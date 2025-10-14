@@ -1,11 +1,3 @@
----
-tags: [software, setup]
-status: draft
-related: []
-summary: >
-  Prepare a ShadowHound ROS 2 development workstation with essential tooling.
----
-
 # ROS 2 Workstation Setup
 
 ## Purpose
@@ -56,5 +48,5 @@ Document the baseline workstation setup for developing and testing ShadowHound R
 
 ## References
 - ROS 2 Humble Installation Guide
-- [Software Index](../software/software_hub.md)
-- [Vault Index](../index.md)
+- [Software Index](Software-Hub)
+- [Vault Index](Index)

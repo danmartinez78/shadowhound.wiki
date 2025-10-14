@@ -1,11 +1,3 @@
----
-tags: [software, configuration]
-status: draft
-related: []
-summary: >
-  Reference for managing ShadowHound environment variables and `.env` templates across development and production deployments.
----
-
 # Environment Configuration Guide
 
 ## Purpose
@@ -13,7 +5,7 @@ Document the environment variables and templates that govern ShadowHound behavio
 
 ## Prerequisites
 - Repository cloned with access to the `.env.*` templates in the project root.
-- Understanding of the launch automation from [Script Catalog](scripts.md).
+- Understanding of the launch automation from [Script Catalog](Scripts).
 - Sensitive credentials (OpenAI keys, robot IP addresses) stored securely before editing `.env` files.
 
 ## Steps
@@ -79,6 +71,6 @@ ENABLE_WEB_INTERFACE=false
 - [x] Verified .env templates exist in repository root.
 
 ## References
-- [Script Catalog](scripts.md)
-- [WebRTC Direct Test](../networking/webrtc_direct_test.md)
-- [Troubleshooting Hub](../troubleshooting/troubleshooting_hub.md)
+- [Script Catalog](Scripts)
+- [WebRTC Direct Test](Webrtc-Direct-Test)
+- [Troubleshooting Hub](Troubleshooting-Hub)

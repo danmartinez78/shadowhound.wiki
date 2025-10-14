@@ -1,11 +1,3 @@
----
-tags: [architecture, refactoring, planning]
-status: planned
-related: [mission_agent_vs_executor, agent_robot_decoupling]
-summary: >
-  Plan for Phase 1 refactoring to rename MissionExecutor → RobotAgent and MissionAgentNode → MissionNode.
----
-
 # Naming Refactor: Mission Components → Clear Layering
 
 **Status**: Planned for Phase 1  
@@ -296,8 +288,8 @@ All touch the same files, so batch the changes.
 ---
 
 **Related Docs**:
-- [Mission Agent vs Executor (current)](../architecture/mission_agent_vs_executor.md)
-- [Agent-Robot Decoupling Analysis](agent_robot_decoupling_analysis.md)
+- [Mission Agent vs Executor (current)](Mission-Agent-Vs-Executor)
+- [Agent-Robot Decoupling Analysis](Agent-Robot-Decoupling-Analysis)
 - [Phase 1 Roadmap](../project_overview/roadmap.md#phase-1-skills-foundation)
 
 **Status**: Planned, ready to execute in Phase 1

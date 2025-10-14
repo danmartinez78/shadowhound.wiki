@@ -1,11 +1,3 @@
----
-tags: [software, automation]
-status: draft
-related: []
-summary: >
-  Catalog of ShadowHound helper scripts for launching, testing, and maintaining the workspace.
----
-
 # Script Catalog
 
 ## Purpose
@@ -13,13 +5,13 @@ Centralize knowledge about the helper scripts that automate ShadowHound setup, l
 
 ## Prerequisites
 - Repository cloned with execute permissions retained on the `scripts/` directory.
-- [ROS 2 Workstation Setup](../software/ros2_setup.md) completed so ROS 2, colcon, and Python dependencies are available.
-- Familiarity with environment configuration from [Environment Configuration Guide](environment_configuration.md).
+- [ROS 2 Workstation Setup](Ros2-Setup) completed so ROS 2, colcon, and Python dependencies are available.
+- Familiarity with environment configuration from [Environment Configuration Guide](Environment-Configuration).
 
 ## Steps
 1. Select a launch profile (`./start.sh`, quick-start wrappers, or targeted helpers) that matches your scenario.
 2. Run the prerequisite health checks (dependency, network, or configuration) before commanding the robot.
-3. Capture observations in [Troubleshooting Hub](../troubleshooting/troubleshooting_hub.md) and update this catalog when scripts change.
+3. Capture observations in [Troubleshooting Hub](Troubleshooting-Hub) and update this catalog when scripts change.
 
 ### Launch & Orchestration
 - **`./start.sh [options]`** — Primary orchestrator that validates prerequisites, configures `.env`, builds the workspace, and starts the ROS and web stack. Key flags:
@@ -35,9 +27,9 @@ Centralize knowledge about the helper scripts that automate ShadowHound setup, l
 - **`test_topic_visibility.sh`** — Confirms ROS 2 topics are visible in the current domain.
 
 ### Development Workflow Helpers
-- **`scripts/add-devlog-entry.sh`** — Interactive assistant that inserts formatted entries into [Development Log](../research/devlog.md).
+- **`scripts/add-devlog-entry.sh`** — Interactive assistant that inserts formatted entries into [Development Log](Devlog).
 - **`scripts/update_repos.sh`** — Updates the repository and submodules with optional `--auto` or `--fetch-only` flags.
-- Deprecated: `scripts/setup_webrtc_test.sh` (bespoke `.env` generation). Use your standard `.env` and see [Environment Configuration Guide](../software/environment_configuration.md).
+- Deprecated: `scripts/setup_webrtc_test.sh` (bespoke `.env` generation). Use your standard `.env` and see [Environment Configuration Guide](Environment-Configuration).
 
 ### Example Workflow
 ```bash
@@ -54,7 +46,7 @@ Centralize knowledge about the helper scripts that automate ShadowHound setup, l
 ### Troubleshooting Patterns
 - Re-run `scripts/check-deps.sh` after updating containers or OS packages.
 - Use `./start.sh --mock` when hardware is unavailable but you need ROS and the web UI.
-- If environment variables appear missing, verify your standard `.env` aligns with the [Environment Configuration Guide](../software/environment_configuration.md).
+- If environment variables appear missing, verify your standard `.env` aligns with the [Environment Configuration Guide](Environment-Configuration).
 
 ## Validation
 - [x] Launch scripts tested in both development and production modes after edits.
@@ -63,6 +55,6 @@ Centralize knowledge about the helper scripts that automate ShadowHound setup, l
 - [x] Verified all referenced scripts exist in the repository.
 
 ## References
-- [Environment Configuration Guide](environment_configuration.md)
-- [WebRTC Direct Test](../networking/webrtc_direct_test.md)
-- [Troubleshooting Hub](../troubleshooting/troubleshooting_hub.md)
+- [Environment Configuration Guide](Environment-Configuration)
+- [WebRTC Direct Test](Webrtc-Direct-Test)
+- [Troubleshooting Hub](Troubleshooting-Hub)

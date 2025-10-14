@@ -1,11 +1,3 @@
----
-tags: [history, timeline, retrospective]
-status: closed
-related: [history_hub.md, ../legacy/legacy_hub.md, ../development/devlog.md]
-summary: >
-  Complete history of ShadowHound project from inception (Oct 3, 2025) through Oct 13, 2025 - 389 commits, 10 days of intensive development. CLOSED HISTORICAL PERIOD.
----
-
 # ShadowHound Project History: October 2025
 
 **Period**: October 3-13, 2025 (10 days)  
@@ -848,13 +840,13 @@ In **10 days** (Oct 3-13), we:
 
 ## Related Documents
 
-- [History Hub](history_hub.md) - Index of all historical narratives
-- [Legacy Hub](../legacy/legacy_hub.md) - Granular artifacts from this period (41 files)
-- [Development Log](../development/devlog.md) - Daily development tracking (Oct 14+)
-- [MVP Roadmap](../project_overview/mvp_embodied_ai_platform.md) - Current project goals
-- [Recent Work](../development/recent_work.md) - Last 5 days summary
-- [Mission Agent vs Executor](../architecture/mission_agent_vs_executor.md) - Architecture reference
-- [Cloud Agent Workflow](../development/cloud_agent_workflow.md) - High-velocity collaboration
+- [History Hub](History-Hub) - Index of all historical narratives
+- [Legacy Hub](Legacy-Hub) - Granular artifacts from this period (41 files)
+- [Development Log](Devlog) - Daily development tracking (Oct 14+)
+- [MVP Roadmap](Mvp-Embodied-Ai-Platform) - Current project goals
+- [Recent Work](Recent-Work) - Last 5 days summary
+- [Mission Agent vs Executor](Mission-Agent-Vs-Executor) - Architecture reference
+- [Cloud Agent Workflow](Cloud-Agent-Workflow) - High-velocity collaboration
 
 ---
 

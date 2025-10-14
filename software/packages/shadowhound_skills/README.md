@@ -353,10 +353,10 @@ export ALIBABA_API_KEY='your-key-here'
 
 ## References
 
-- [DIMOS Vision Capabilities](../../../integrations/dimos_vision_capabilities.md)
-- [Vision Integration Design](../../../integrations/vision_integration_design.md)
-- [Camera Architecture](../../../architecture/camera_architecture.md)
-- [Project Overview](../../../project_overview/mvp_embodied_ai_platform.md)
+- [DIMOS Vision Capabilities](Dimos-Vision-Capabilities)
+- [Vision Integration Design](Vision-Integration-Design)
+- [Camera Architecture](Camera-Architecture)
+- [Project Overview](Mvp-Embodied-Ai-Platform)
 
 ## License
 

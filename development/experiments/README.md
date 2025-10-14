@@ -1,11 +1,3 @@
----
-tags: [development, experiments, documentation]
-status: active
-related: [devlog.md, recent_work.md]
-summary: >
-  Guide for documenting experimental work and research-driven development
----
-
 # Experiment Documentation Guide
 
 ## Purpose
@@ -136,7 +128,7 @@ What we believe will work and why.
 ### Evening: Local LLM Integration Complete
 **Type**: Feature
 **Status**: ✅ Complete
-**Experiment Doc**: [experiments/local_llm_exploration_oct10_2025.md](experiments/local_llm_exploration_oct10_2025.md)
+**Experiment Doc**: [experiments/local_llm_exploration_oct10_2025.md](Local-Llm-Exploration-Oct10-2025)
 
 Tested 4 LLM models, selected Mistral 7B for 24x speed improvement.
 
@@ -228,8 +220,8 @@ git merge feature/local-llm
 
 See these real examples from ShadowHound development:
 
-- [local_llm_exploration_oct10_2025.md](local_llm_exploration_oct10_2025.md) - LLM model selection
-- [dimos_integration_oct05_2025.md](dimos_integration_oct05_2025.md) - Feature branch work
+- [local_llm_exploration_oct10_2025.md](Local-Llm-Exploration-Oct10-2025) - LLM model selection
+- [dimos_integration_oct05_2025.md](Dimos-Integration-Oct05-2025) - Feature branch work
 
 ## Agent Instructions
 
@@ -255,8 +247,8 @@ See these real examples from ShadowHound development:
 
 ## Questions?
 
-- See [devlog.md](../devlog.md) for the lightweight timeline
-- See [recent_work.md](../recent_work.md) for last 5 days summary
+- See [devlog.md](Devlog) for the lightweight timeline
+- See [recent_work.md](Recent-Work) for last 5 days summary
 - See examples in this directory for real-world usage
 
 ---

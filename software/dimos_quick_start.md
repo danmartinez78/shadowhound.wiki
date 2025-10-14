@@ -1,11 +1,3 @@
----
-tags: [software, dimos]
-status: draft
-related: []
-summary: >
-  Fast-start workflow for integrating the DIMOS framework with ShadowHound, including workspace setup, skill authoring, and testing.
----
-
 # DIMOS Integration Quick Start
 
 ## Purpose
@@ -93,6 +85,6 @@ class PatrolArea(AbstractRobotSkill):
 - [ ] Custom skill registration verified via DIMOS agent or direct execution.
 
 ## References
-- [Script Catalog](scripts.md)
-- [Environment Configuration Guide](environment_configuration.md)
-- [Hardware Stack Overview](../hardware/hardware_hub.md)
+- [Script Catalog](Scripts)
+- [Environment Configuration Guide](Environment-Configuration)
+- [Hardware Stack Overview](Hardware-Hub)

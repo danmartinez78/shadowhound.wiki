@@ -1,12 +1,3 @@
----
-tags: [legacy, archive]
-status: active
-related: [../history/history_hub.md]
-summary: >
-  Archive of granular documentation artifacts from Oct 3-13, 2025 - raw day-by-day working documents that informed the comprehensive history.
-aliases: [Archive, Legacy Docs, Artifacts]
----
-
 # Legacy Documentation Archive
 
 ## Purpose
@@ -27,7 +18,7 @@ This directory contains 41 legacy documentation files created during the intensi
 ## Key Documents
 
 ### Comprehensive History
-**For the authoritative narrative**, see **[History Hub](../history/history_hub.md)** → [Project History Oct 3-13](../history/project_history_oct_2025.md)
+**For the authoritative narrative**, see **[History Hub](History-Hub)** → [Project History Oct 3-13](Project-History-Oct-2025)
 
 ### Granular Historical Artifacts (41 files)
 Detailed documentation created during development, organized by theme:
@@ -58,7 +49,7 @@ Detailed documentation created during development, organized by theme:
 ## Usage Guidelines
 
 **For Understanding Project History**:
-1. Read the comprehensive narrative at [History Hub](../history/history_hub.md) first
+1. Read the comprehensive narrative at [History Hub](History-Hub) first
 2. Reference granular docs in this directory for specific technical details if needed
 
 **For Current Development**:
@@ -71,13 +62,13 @@ Detailed documentation created during development, organized by theme:
 - **Archive Created**: October 14, 2025
 - **Status**: Closed - read-only historical archive
 - **Files**: 41 granular artifacts
-- **Synthesis**: See [Project History Oct 3-13](../history/project_history_oct_2025.md)
+- **Synthesis**: See [Project History Oct 3-13](Project-History-Oct-2025)
 
 ## See Also
-- [History Hub](../history/history_hub.md) - Synthesized historical narratives
-- [Development Log](../development/devlog.md) - Current daily development tracking
-- [MVP Roadmap](../project_overview/mvp_embodied_ai_platform.md) - Project goals and scope
-- [Recent Work](../development/recent_work.md) - Last 5 days summary
+- [History Hub](History-Hub) - Synthesized historical narratives
+- [Development Log](Devlog) - Current daily development tracking
+- [MVP Roadmap](Mvp-Embodied-Ai-Platform) - Project goals and scope
+- [Recent Work](Recent-Work) - Last 5 days summary
 
 ---
 

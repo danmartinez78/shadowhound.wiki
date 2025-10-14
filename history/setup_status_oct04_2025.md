@@ -1,12 +1,3 @@
----
-tags: [project_overview/status, dimos, integration]
-status: active
-related: []
-summary: >
-  Snapshot of the DIMOS integration status as of October 4, 2025, including repository layout and next steps.
-aliases: [dimos-integration, setup-milestone]
----
-
 # Project Setup Status (October 4, 2025)
 
 ## Purpose
@@ -69,13 +60,13 @@ Expected output snippet:
 - [ ] Follow-up tasks captured in the roadmap or package-specific backlogs.
 
 ## See Also
-- [Project Overview Hub](../project_overview/project_overview_hub.md) - Planning and status tracking
-- [Architecture Review](../project_overview/architecture_review_summary.md) - Design decisions
-- [Submodule Policy](../development/submodule_policy.md) - Git submodule guidelines
-- [Software Hub](../software/software_hub.md) - Package development
-- [Project Roadmap](../project_overview/roadmap.md) - Milestone tracking
+- [Project Overview Hub](Project-Overview-Hub) - Planning and status tracking
+- [Architecture Review](Architecture-Review-Summary) - Design decisions
+- [Submodule Policy](Submodule-Policy) - Git submodule guidelines
+- [Software Hub](Software-Hub) - Package development
+- [Project Roadmap](Roadmap) - Milestone tracking
 
 ## References
-- [Documentation Root](../project_overview/project_overview_hub.md)
-- [Development Hub](../development/development_hub.md)
-- [System Architecture](../architecture/architecture_hub.md)
+- [Documentation Root](Project-Overview-Hub)
+- [Development Hub](Development-Hub)
+- [System Architecture](Architecture-Hub)

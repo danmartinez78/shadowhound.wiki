@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Push Summary - October 7, 2025
 
 ## Purpose
@@ -162,4 +154,4 @@ All fixes have been successfully pushed to the remote repository. The system is 
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

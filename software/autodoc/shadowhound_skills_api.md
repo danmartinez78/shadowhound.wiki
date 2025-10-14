@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for shadowhound_skills_api.
----
-
 # shadowhound_skills API Reference
 
 Auto-generated Python API documentation.
@@ -158,5 +150,5 @@ List all available skills.
 
 ## References
 
-- [Package Overview](shadowhound_skills.md)
-- [Return to Autodoc Index](_index.md)
+- [Package Overview](Shadowhound-Skills)
+- [Return to Autodoc Index](Index)

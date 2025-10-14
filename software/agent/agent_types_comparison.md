@@ -1,12 +1,3 @@
----
-tags: [project_overview/reference, agent, llm, performance]
-status: active
-related: []
-summary: >
-  Quick reference guide for ShadowHound agent types (OpenAIAgent vs PlanningAgent) and performance characteristics.
-aliases: [agent-reference, agent-types]
----
-
 # ShadowHound Agent Quick Reference
 
 ```
@@ -218,13 +209,13 @@ Test "rotate right and step back" again and watch it execute properly!
 ```
 
 ## See Also
-- [Project Overview Hub](../project_overview/project_overview_hub.md) - Planning and operations
-- [Quick Reference](../project_overview/quick_reference.md) - General command cheat sheet
-- [Agent Architecture](../software/agent/dimos_agent_architecture.md) - Detailed design docs
-- [LLM Integration](../software/llm/llm_hub.md) - Backend configuration
-- [Troubleshooting](../troubleshooting/troubleshooting_hub.md) - Agent diagnostics
+- [Project Overview Hub](Project-Overview-Hub) - Planning and operations
+- [Quick Reference](Quick-Reference) - General command cheat sheet
+- [Agent Architecture](Dimos-Agent-Architecture) - Detailed design docs
+- [LLM Integration](Llm-Hub) - Backend configuration
+- [Troubleshooting](Troubleshooting-Hub) - Agent diagnostics
 
 ## References
-- [Documentation Root](../project_overview/project_overview_hub.md)
-- [Software Hub](../software/software_hub.md)
-- [System Architecture](../architecture/architecture_hub.md)
+- [Documentation Root](Project-Overview-Hub)
+- [Software Hub](Software-Hub)
+- [System Architecture](Architecture-Hub)

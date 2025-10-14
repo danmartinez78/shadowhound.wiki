@@ -1,13 +1,3 @@
----
-tags: [experiment, llm, local-inference, performance]
-status: complete
-started: 2025-10-10
-completed: 2025-10-10
-related: [../software/llm/thor_performance_notes.md, ../architecture/local_ai_roadmap.md]
-summary: >
-  Explored local LLM alternatives to OpenAI cloud, tested 4 models, selected Mistral 7B for 24x speed improvement
----
-
 # Local LLM Exploration
 
 ## Context
@@ -205,8 +195,8 @@ vLLM server running on Thor AGX Orin (64GB RAM) can host 7B-13B parameter models
 
 ## References
 
-- [Thor Performance Notes](../software/llm/thor_performance_notes.md)
-- [Local AI Roadmap](../architecture/local_ai_roadmap.md)
+- [Thor Performance Notes](Thor-Performance-Notes)
+- [Local AI Roadmap](Local-Ai-Roadmap)
 - vLLM Documentation: https://docs.vllm.ai/
 - Mistral AI: https://mistral.ai/
 - Tool calling test script: `test_backend_validation.py`

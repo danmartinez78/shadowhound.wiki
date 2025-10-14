@@ -1,12 +1,3 @@
----
-tags: [project_overview/reference, commands, operations]
-status: active
-related: []
-summary: >
-  Command cheat sheet and operational shortcuts for ShadowHound maintainers.
-aliases: [commands, cheat-sheet]
----
-
 # Quick Reference
 
 ## Purpose
@@ -14,8 +5,8 @@ Aggregate frequently used commands, environment tweaks, and emergency actions so
 
 ## Prerequisites
 - Repository workspace initialized with the DIMOS and ShadowHound packages.
-- Awareness of the launch tooling outlined in [Script Catalog](../software/scripts.md).
-- Environment variables configured according to [Environment Configuration Guide](../software/environment_configuration.md).
+- Awareness of the launch tooling outlined in [Script Catalog](Scripts).
+- Environment variables configured according to [Environment Configuration Guide](Environment-Configuration).
 
 ## Steps
 1. Use the command tables below to execute common maintenance, launch, and diagnostic workflows.
@@ -122,13 +113,13 @@ rm -rf build install log
 - [x] Updated to reflect DIMOS integration and current package structure.
 
 ## See Also
-- [Project Overview Hub](../project_overview/project_overview_hub.md) - Planning and operations
-- [Agent Quick Reference](../project_overview/agent_quick_reference.md) - Agent-specific commands
-- [Quick Start](../project_overview/quick_start.md) - Rapid launch checklist
-- [Environment Variables](../software/configuration/environment_variables.md) - Complete reference
-- [Troubleshooting](../troubleshooting/troubleshooting_hub.md) - Diagnostic workflows
+- [Project Overview Hub](Project-Overview-Hub) - Planning and operations
+- [Agent Quick Reference](Agent-Quick-Reference) - Agent-specific commands
+- [Quick Start](Quick-Start) - Rapid launch checklist
+- [Environment Variables](Environment-Variables) - Complete reference
+- [Troubleshooting](Troubleshooting-Hub) - Diagnostic workflows
 
 ## References
-- [Documentation Root](../project_overview/project_overview_hub.md)
-- [Software Hub](../software/software_hub.md)
-- [Development Hub](../development/development_hub.md)
+- [Documentation Root](Project-Overview-Hub)
+- [Software Hub](Software-Hub)
+- [Development Hub](Development-Hub)

@@ -1,11 +1,3 @@
----
-tags: [development/process, docs, cleanup]
-status: active
-related: []
-summary: >
-  Standardize and clean documentation folder-by-folder with clear checklists and Obsidian graph optimization guidelines.
----
-
 # Per-directory Documentation Review Plan
 
 ## Purpose
@@ -126,8 +118,8 @@ To create a highly navigable graph view in Obsidian, apply these patterns during
 - Example:
   ```markdown
   ## See Also
-  - [Backend Comparison](../software/llm/backend_quick_reference.md)
-  - [vLLM Alternative](../software/llm/vllm_quickstart.md)
+  - [Backend Comparison](Backend-Quick-Reference)
+  - [vLLM Alternative](Vllm-Quickstart)
   ```
 
 ### Avoid Orphans

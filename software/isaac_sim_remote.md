@@ -1,11 +1,3 @@
----
-tags: [software, simulation]
-status: draft
-related: []
-summary: >
-  Configure Isaac Sim for remote streaming into the ShadowHound development environment.
----
-
 # Isaac Sim Remote Streaming
 
 ## Purpose
@@ -41,9 +33,9 @@ Provide a repeatable process for connecting NVIDIA Isaac Sim running on a remote
 ## Validation
 - [ ] Streaming client renders Isaac Sim viewport with <100 ms latency.
 - [ ] ROS 2 bridge publishes `/shadowhound/sim/status` without errors.
-- [ ] Networking checklist in [Networking Index](../networking/networking_hub.md) is satisfied.
+- [ ] Networking checklist in [Networking Index](Networking-Hub) is satisfied.
 
 ## References
 - NVIDIA Isaac Sim Streaming Docs
-- [Autodoc Index](./autodoc/_index.md)
-- [Software Index](../software/software_hub.md)
+- [Autodoc Index](Index)
+- [Software Index](Software-Hub)

@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Multi-Step Execution Issue & Solution
 
 ## Purpose
@@ -488,4 +480,4 @@ Then test your command again and watch it execute **correctly** in sequence! ðŸš
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../issues/issues_hub.md)
+- [Knowledge Base Index](Issues-Hub)

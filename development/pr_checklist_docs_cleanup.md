@@ -1,11 +1,3 @@
----
-tags: [development, docs]
-status: draft
-related: []
-summary: >
-  Pull request checklist for documentation-only changes to ensure consistency, navigation, and link integrity.
----
-
 # PR Checklist: Docs Cleanup
 
 Use this checklist when submitting documentation-only changes.

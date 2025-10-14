@@ -1,11 +1,3 @@
----
-tags: [policy, critical, mvp, governance]
-status: active
-related: [mvp_embodied_ai_platform.md]
-summary: >
-  Protection and governance policy for MVP roadmap document
----
-
 # MVP Roadmap Protection Policy
 
 **Created**: 2025-10-14  

@@ -1,12 +1,3 @@
----
-tags: [hardware/power, hardware/networking, sensors, configuration]
-status: draft
-related: []
-aliases: [Network & Power Topologies]
-summary: >
-  Comprehensive wiring and network configurations for ShadowHound hardware combinations: Thor + GO2 baseline, RealSense D555 variant, and DreamVu PAL variant.
----
-
 # ShadowHound Network & Power Topologies
 
 ## Purpose
@@ -355,14 +346,14 @@ ros2 topic list | grep /pal/
 - [ ] Documentation reviewed for accuracy against current hardware
 
 ## See Also
-- [Networking Documentation](../networking/networking_hub.md) — DDS configuration and connectivity testing
-- [360° Vision Options](../hardware/omni_vision_exploration.md) — Comprehensive sensor comparison
-- [Omni Vision Setup](../hardware/omni_vision_sensor_setup.md) — Additional sensor integration notes
-- [DDS Direct Test](../networking/dds_direct_test.md) — ROS 2 DDS connectivity validation
+- [Networking Documentation](Networking-Hub) — DDS configuration and connectivity testing
+- [360° Vision Options](Omni-Vision-Exploration) — Comprehensive sensor comparison
+- [Omni Vision Setup](Omni-Vision-Sensor-Setup) — Additional sensor integration notes
+- [DDS Direct Test](Dds-Direct-Test) — ROS 2 DDS connectivity validation
 
 ## References
-- [Hardware Stack Overview](../hardware/hardware_hub.md)
-- [Documentation Index](../index.md)
+- [Hardware Stack Overview](Hardware-Hub)
+- [Documentation Index](Index)
 - RealSense D555 Datasheet v1.1 (Power over Ethernet 802.3at, Gigabit, DDS support)
 - DreamVu PAL SDK: https://dreamvu.com/support/
 - Unitree GO2 Documentation: Factory IP 192.168.123.161, Xavier Backpack 192.168.123.18

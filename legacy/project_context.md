@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # ShadowHound Project Context
 
 ## Purpose
@@ -673,4 +665,4 @@ _This is the source of truth for ShadowHound architecture. Built on [DIMOS](http
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # ShadowHound Development Roadmap
 
 ## Purpose
@@ -404,7 +396,7 @@ logs for that name from being published on the rosout topic.
 
 Many tasks in this roadmap can be delegated to **Codex agents** working in limited Ubuntu 24.04 containers without ROS2 dependencies.
 
-**See**: [`agent_tasks.md`](agent_tasks.md) for ready-to-assign work packages including:
+**See**: [`agent_tasks.md`](Agent-Tasks) for ready-to-assign work packages including:
 - 🎨 **Web UI components** (terminal, LiDAR BEV, camera feed)
 - 🧠 **AI/Agent logic** (personality system, RAG implementation)
 - 📚 **Documentation** (hardware guides, API reference)
@@ -440,4 +432,4 @@ To update status:
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

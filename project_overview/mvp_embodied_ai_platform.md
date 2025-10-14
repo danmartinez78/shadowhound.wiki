@@ -1,11 +1,3 @@
----
-tags: [project, mvp, roadmap, planning, transformers, embodied-ai]
-status: active
-related: [roadmap.md, project_history_oct_2025.md]
-summary: >
-  MVP definition and roadmap for ShadowHound embodied AI robot platform
----
-
 # ShadowHound MVP: Embodied AI Robot Platform
 
 **Created**: 2025-10-14  
@@ -434,7 +426,7 @@ User interface uses 0-100% scale ("Set humor to 60%"), but the actual LLM prompt
 - [ ] Choose vision stack (DIMOS vs VLM vs hybrid)
 - [ ] Implement object detection skill integrated with mission agent
 - [ ] Test on real household objects (balls, appliances, furniture)
-- [ ] Define minimal skill set needed for MVP missions (see [Skills Inventory](../software/skills_inventory.md))
+- [ ] Define minimal skill set needed for MVP missions (see [Skills Inventory](Skills-Inventory))
 - [ ] Audit DIMOS MyUnitreeSkills to identify working vs WebRTC-blocked skills
 - [ ] Decide on skill implementation approach (DIMOS native vs custom wrapper)
 - [ ] **Success Metric**: "Find the red ball" mission succeeds with 80% accuracy

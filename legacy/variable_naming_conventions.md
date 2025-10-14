@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Variable Naming Conventions
 
 ## Purpose
@@ -163,4 +155,4 @@ Preserve historical context while signaling that this page requires verification
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

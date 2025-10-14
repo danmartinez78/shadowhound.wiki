@@ -1,19 +1,11 @@
----
-tags: [software, operations]
-status: draft
-related: []
-summary: >
-  Reference for the `start.sh` launcher and companion helpers that orchestrate ShadowHound deployments.
----
-
 # Start Script Reference
 
 ## Purpose
 Explain how the `start.sh` orchestration script and its helpers prepare, validate, and launch the ShadowHound stack for development and production.
 
 ## Prerequisites
-- Environment configured per [Environment Configuration Guide](environment_configuration.md).
-- Familiarity with the broader script ecosystem in [Script Catalog](scripts.md).
+- Environment configured per [Environment Configuration Guide](Environment-Configuration).
+- Familiarity with the broader script ecosystem in [Script Catalog](Scripts).
 - Ability to run commands within the development container or a compatible ROS 2 workstation.
 
 ## Steps
@@ -47,7 +39,7 @@ Explain how the `start.sh` orchestration script and its helpers prepare, validat
 ### Troubleshooting Checklist
 - Re-run with `--mock` if hardware connectivity blocks the workflow.
 - Change ports using `--web-port` when the default 8080 is occupied.
-- If environment variables seem missing or inconsistent, review your standard `.env` against the [Environment Configuration Guide](environment_configuration.md).
+- If environment variables seem missing or inconsistent, review your standard `.env` against the [Environment Configuration Guide](Environment-Configuration).
 
 ## Validation
 - [x] `start.sh` completes without errors for both development and production presets.
@@ -56,6 +48,6 @@ Explain how the `start.sh` orchestration script and its helpers prepare, validat
 - [x] Verified all referenced scripts exist in the repository.
 
 ## References
-- [Script Catalog](scripts.md)
-- [Environment Configuration Guide](environment_configuration.md)
-- [WebRTC Direct Test](../networking/webrtc_direct_test.md)
+- [Script Catalog](Scripts)
+- [Environment Configuration Guide](Environment-Configuration)
+- [WebRTC Direct Test](Webrtc-Direct-Test)

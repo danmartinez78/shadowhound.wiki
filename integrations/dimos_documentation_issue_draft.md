@@ -1,11 +1,3 @@
----
-tags: [dimos, documentation, issue-draft]
-status: draft
-related: []
-summary: >
-  Draft GitHub issue for dimos-unitree documentation improvements.
----
-
 # DIMOS Documentation Issue Draft
 
 **Repository**: https://github.com/danmartinez78/dimos-unitree  

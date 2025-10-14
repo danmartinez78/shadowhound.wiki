@@ -1,11 +1,3 @@
----
-tags: [software, packages, ros2, index]
-status: active
-related: [software_hub.md, autodoc/_index.md]
-summary: >
-  Index of all ShadowHound ROS2 packages with links to documentation
----
-
 # ShadowHound ROS2 Packages
 
 **Purpose**: Index of all ROS2 packages in the ShadowHound workspace  
@@ -30,7 +22,7 @@ ShadowHound consists of three core ROS2 packages that integrate with the DIMOS f
 
 **Type**: `ament_cmake`  
 **Location**: `src/shadowhound_bringup/`  
-**Documentation**: [README](shadowhound_bringup/README.md)
+**Documentation**: [README](Readme)
 
 ### Purpose
 Launch files and configurations for the complete ShadowHound system, integrating DIMOS and ShadowHound components.
@@ -52,7 +44,7 @@ ros2 launch shadowhound_bringup shadowhound.launch.py
 
 **Type**: `ament_python`  
 **Location**: `src/shadowhound_skills/`  
-**Documentation**: [README](shadowhound_skills/README.md)
+**Documentation**: [README](Readme)
 
 ### Purpose
 Vision capabilities for ShadowHound using DIMOS Qwen VLM integration. Provides 4 vision skills that enable the robot to understand its visual environment.
@@ -75,10 +67,10 @@ Vision capabilities for ShadowHound using DIMOS Qwen VLM integration. Provides 4
 **Type**: `ament_python`  
 **Location**: `src/shadowhound_mission_agent/`  
 **Documentation**: 
-- [README](shadowhound_mission_agent/README.md) - Overview and usage
-- [Agent Architecture](shadowhound_mission_agent/agent_architecture.md) - Architecture design
-- [Agent Design](shadowhound_mission_agent/agent_design.md) - Detailed design docs
-- [Web Interface](shadowhound_mission_agent/web_interface.md) - Web dashboard docs
+- [README](Readme) - Overview and usage
+- [Agent Architecture](Agent-Architecture) - Architecture design
+- [Agent Design](Agent-Design) - Detailed design docs
+- [Web Interface](Web-Interface) - Web dashboard docs
 
 ### Purpose
 ROS2 package that provides autonomous mission execution for the Unitree Go2 robot using the DIMOS framework. Acts as the integration layer between ROS2 and DIMOS agents.

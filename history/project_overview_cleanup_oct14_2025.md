@@ -1,11 +1,3 @@
----
-tags: [project_overview, cleanup, tracking]
-status: active
-related: [mvp_embodied_ai_platform.md]
-summary: >
-  Tracking document for project_overview cleanup session (Oct 14, 2025)
----
-
 # Project Overview Cleanup Tracking
 
 **Date**: 2025-10-14  
@@ -54,7 +46,7 @@ summary: >
 **Rationale**: Skills audit needed but shouldn't prescribe specific skills in MVP  
 **Content Added**:
 ```markdown
-- [ ] Define minimal skill set needed for MVP missions (see [Skills Inventory](../software/skills_inventory.md))
+- [ ] Define minimal skill set needed for MVP missions (see [Skills Inventory](Skills-Inventory))
 - [ ] Audit DIMOS MyUnitreeSkills to identify working vs WebRTC-blocked skills
 - [ ] Decide on skill implementation approach (DIMOS native vs custom wrapper)
 ```

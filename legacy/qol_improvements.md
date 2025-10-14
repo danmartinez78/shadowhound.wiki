@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # QoL Improvements Summary
 
 ## Purpose
@@ -201,4 +193,4 @@ All tools are in place - time to get the mission agent initializing! 🚀
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

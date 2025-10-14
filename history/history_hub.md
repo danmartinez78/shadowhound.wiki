@@ -1,12 +1,3 @@
----
-tags: [history, index]
-status: active
-related: [../development/devlog.md, ../legacy/legacy_hub.md]
-summary: >
-  Index of synthesized historical narratives - comprehensive retrospectives of closed development periods.
-aliases: [History, Project History]
----
-
 # Project History
 
 ## Purpose
@@ -50,7 +41,7 @@ Artifacts preserved in → legacy/ (granular reference)
 
 ### October 2025: Project Bootstrap (Oct 3-13)
 
-**[Project History: October 3-13, 2025](project_history_oct_2025.md)** ✅ Complete
+**[Project History: October 3-13, 2025](Project-History-Oct-2025)** ✅ Complete
 - **Period**: 10 days (Oct 3-13, 2025)
 - **Commits**: 389 commits
 - **Focus**: Initial development environment, DIMOS integration, mission agent architecture
@@ -64,8 +55,8 @@ Artifacts preserved in → legacy/ (granular reference)
   - Cloud agent workflow established (8x velocity)
 
 **Supporting Materials**:
-- [Legacy artifacts](../legacy/legacy_hub.md) - 41 granular documents from Oct 3-13
-- [Development log](../development/devlog.md) - Ongoing daily entries (Oct 14+)
+- [Legacy artifacts](Legacy-Hub) - 41 granular documents from Oct 3-13
+- [Development log](Devlog) - Ongoing daily entries (Oct 14+)
 
 ---
 
@@ -102,10 +93,10 @@ Each will synthesize the corresponding period from `devlog.md` and close with co
 ---
 
 ## See Also
-- [Development Log](../development/devlog.md) - Active daily tracking (Oct 14+)
-- [Legacy Hub](../legacy/legacy_hub.md) - Raw historical artifacts (Oct 3-13)
-- [MVP Roadmap](../project_overview/mvp_embodied_ai_platform.md) - Current project goals
-- [Recent Work](../development/recent_work.md) - Last 5 days summary
+- [Development Log](Devlog) - Active daily tracking (Oct 14+)
+- [Legacy Hub](Legacy-Hub) - Raw historical artifacts (Oct 3-13)
+- [MVP Roadmap](Mvp-Embodied-Ai-Platform) - Current project goals
+- [Recent Work](Recent-Work) - Last 5 days summary
 
 ---
 

@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for shadowhound_bringup.
----
-
 # shadowhound_bringup Package
 
 ## Package Metadata
@@ -34,7 +26,7 @@ Launch files and configurations for ShadowHound autonomous robot system
 
 ## Prerequisites
 
-- ROS 2 workspace configured per [ROS 2 Workstation Setup](../ros2_setup.md).
+- ROS 2 workspace configured per [ROS 2 Workstation Setup](Ros2-Setup).
 
 ## Steps
 
@@ -51,4 +43,4 @@ Launch files and configurations for ShadowHound autonomous robot system
 ## References
 
 - Source directory: `src/shadowhound_bringup`
-- [Return to Autodoc Index](_index.md)
+- [Return to Autodoc Index](Index)

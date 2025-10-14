@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # How ShadowHound Works with ChatGPT API
 
 ## Purpose
@@ -472,4 +464,4 @@ Your ShadowHound web interface makes all of this accessible through a beautiful 
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../integrations/integrations_hub.md)
+- [Knowledge Base Index](Integrations-Hub)

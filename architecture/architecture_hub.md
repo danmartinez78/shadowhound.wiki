@@ -1,12 +1,3 @@
----
-tags: [architecture, index]
-status: active
-related: []
-aliases: [Architecture Index]
-summary: >
-  Architecture documentation index covering system design, component relationships, and deployment topology.
----
-
 # Architecture Documentation
 
 System architecture, design decisions, and component relationships.
@@ -38,13 +29,13 @@ ShadowHound is an autonomous mobile robot system combining ROS2 navigation with 
 ## Documents
 
 ### System Architecture
-- [Architecture Clarification](../architecture/architecture_clarification.md) - Core architectural decisions
-- [Architecture Update Summary](../architecture/arch_update_summary.md) - Recent architectural changes
-- [Architecture Review Summary](../architecture/architecture_review_summary.md) - October 3 design decisions
-- [Deployment Topology](../architecture/deployment_topology.md) - System deployment and network topology
+- [Architecture Clarification](Architecture-Clarification) - Core architectural decisions
+- [Architecture Update Summary](Arch-Update-Summary) - Recent architectural changes
+- [Architecture Review Summary](Architecture-Review-Summary) - October 3 design decisions
+- [Deployment Topology](Deployment-Topology) - System deployment and network topology
 
 ### Component Architecture
-- [Camera Architecture](../architecture/camera_architecture.md) - Vision system design and data flow
+- [Camera Architecture](Camera-Architecture) - Vision system design and data flow
 
 ## Key Concepts
 
@@ -63,9 +54,9 @@ User Input → Web UI/CLI → Mission Agent → DIMOS Agent → Skills → Robot
 
 ## Related Documentation
 
-- [DIMOS Integration](../integrations/dimos_integration.md) - Framework integration details
-- [Agent Architecture](../software/agent/dimos_agent_architecture.md) - Agent system design
-- [Software Overview](../software/software_hub.md) - Software stack
+- [DIMOS Integration](Dimos-Integration) - Framework integration details
+- [Agent Architecture](Dimos-Agent-Architecture) - Agent system design
+- [Software Overview](Software-Hub) - Software stack
 
 ## Design Principles
 
@@ -75,10 +66,10 @@ User Input → Web UI/CLI → Mission Agent → DIMOS Agent → Skills → Robot
 4. **Type-First**: Type hints, validated inputs, structured results
 
 ## See Also
-- [Software Documentation](../software/software_hub.md) — Software stack and packages
-- [Hardware Documentation](../hardware/hardware_hub.md) — Hardware components and wiring
-- [DIMOS Integration](../integrations/dimos_integration.md) — Framework architecture
-- [Documentation Index](../architecture/architecture_hub.md) — Complete documentation map
+- [Software Documentation](Software-Hub) — Software stack and packages
+- [Hardware Documentation](Hardware-Hub) — Hardware components and wiring
+- [DIMOS Integration](Dimos-Integration) — Framework architecture
+- [Documentation Index](Architecture-Hub) — Complete documentation map
 
-For questions about architecture decisions, see the main [README](../index.md) or create an issue.
+For questions about architecture decisions, see the main [README](Index) or create an issue.
 

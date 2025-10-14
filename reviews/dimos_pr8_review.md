@@ -1,11 +1,3 @@
----
-tags: [review, dimos, documentation, submodule]
-status: active
-related: [dimos-unitree, Issue #7]
-summary: >
-  Comprehensive review of DIMOS PR #8: Documentation for framework extension and integration
----
-
 # DIMOS PR #8 Review: Comprehensive Documentation
 
 **PR**: https://github.com/danmartinez78/dimos-unitree/pull/8  

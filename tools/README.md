@@ -1,18 +1,10 @@
----
-tags: [tools, documentation]
-status: active
-related: [obsidian/README.md]
-summary: >
-  Documentation and development tools for the ShadowHound project.
----
-
 # Development Tools
 
 This directory contains documentation for tools used in the ShadowHound development workflow.
 
 ## Available Tools
 
-### [Obsidian Integration](obsidian/)
+### [Obsidian Integration](Obsidian)
 
 Optional graph view visualization of project documentation.
 
@@ -32,7 +24,7 @@ Optional graph view visualization of project documentation.
 - Exploring new project areas
 - Visualizing information architecture
 
-See [obsidian/README.md](obsidian/) for complete documentation.
+See [obsidian/README.md](Obsidian) for complete documentation.
 
 ---
 

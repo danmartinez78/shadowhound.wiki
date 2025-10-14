@@ -1,18 +1,6 @@
----
-tags: [project_overview/planning, roadmap, milestones, archived]
-status: archived
-archived_date: 2025-10-14
-archived_reason: Superseded by mvp_embodied_ai_platform.md (capability-driven approach)
-historical_value: Documents skills-first implementation strategy as alternative approach
-related: [mvp_embodied_ai_platform.md]
-summary: >
-  [ARCHIVED] High-level phases and milestones for the ShadowHound robot dog initiative (skills-first approach).
-aliases: [roadmap]
----
-
 # Project Roadmap (Archived - Skills-First Approach)
 
-**⚠️ ARCHIVED**: This document has been superseded by [mvp_embodied_ai_platform.md](../project_overview/mvp_embodied_ai_platform.md).
+**⚠️ ARCHIVED**: This document has been superseded by [mvp_embodied_ai_platform.md](Mvp-Embodied-Ai-Platform).
 
 **Historical Context**: This roadmap documented a **skills-first implementation strategy** where development would proceed through phases: build infrastructure → implement skills → add mission agent → hardware validation → advanced features. It represented a 6-month timeline (Oct 2025 - May 2026) with specific skill inventories and phase-based delivery.
 
@@ -37,8 +25,8 @@ Define strategic milestones with specific, measurable deliverables that guide Sh
 
 ## Prerequisites
 - Familiarity with the ShadowHound architecture and mission goals
-- Access to [Status Analysis](status_analysis_2025_10.md) for current state assessment
-- Understanding of [Development Workflows](../development/development_hub.md)
+- Access to [Status Analysis](Status-Analysis-2025-10) for current state assessment
+- Understanding of [Development Workflows](Development-Hub)
 
 ---
 
@@ -363,16 +351,16 @@ Target: Use cloud agents for 30-50% of implementation work
 - [ ] Cloud agent candidates identified for each phase
 
 ## See Also
-- **[Status Analysis (Oct 2025)](status_analysis_2025_10.md)** - Comprehensive state assessment
-- **[Project TODO](todo.md)** - Detailed task backlog
-- **[Setup Status](setup_status.md)** - Initial integration milestone
-- **[Architecture Review](architecture_review_summary.md)** - Design decisions
-- **[Development Hub](../development/development_hub.md)** - Implementation workflows
-- **[Cloud Agent Workflow](../development/cloud_agent_workflow.md)** - High-velocity development
-- **[Software Hub](../software/software_hub.md)** - Package development
+- **[Status Analysis (Oct 2025)](Status-Analysis-2025-10)** - Comprehensive state assessment
+- **[Project TODO](Todo)** - Detailed task backlog
+- **[Setup Status](Setup-Status)** - Initial integration milestone
+- **[Architecture Review](Architecture-Review-Summary)** - Design decisions
+- **[Development Hub](Development-Hub)** - Implementation workflows
+- **[Cloud Agent Workflow](Cloud-Agent-Workflow)** - High-velocity development
+- **[Software Hub](Software-Hub)** - Package development
 
 ## References
-- [Project Overview Hub](project_overview_hub.md)
-- [System Architecture](../architecture/architecture_hub.md)
-- [Repository README](../../README.md)
-- [Development Log](../research/devlog.md)
+- [Project Overview Hub](Project-Overview-Hub)
+- [System Architecture](Architecture-Hub)
+- [Repository README](Readme)
+- [Development Log](Devlog)

@@ -1,12 +1,3 @@
----
-tags: [development, workflow, process, collaboration]
-status: active
-related: [development_hub.md, merge_checklist.md]
-summary: >
-  Collaborative workflow for high-velocity development using GitHub Copilot cloud agents,
-  local AI agents, and human review to parallelize work streams.
----
-
 # Cloud Agent Collaboration Workflow
 
 ## Purpose
@@ -616,10 +607,10 @@ echo "✅ Review complete. Check output above."
 
 ## Related Documents
 
-- [Development Hub](development_hub.md) - Overview of development processes
-- [Merge Checklist](merge_checklist.md) - Standard merge requirements
-- [Submodule Policy](submodule_policy.md) - Git submodule development rules
-- [AGENTS.md](../../AGENTS.md) - AI agent collaboration guidelines
+- [Development Hub](Development-Hub) - Overview of development processes
+- [Merge Checklist](Merge-Checklist) - Standard merge requirements
+- [Submodule Policy](Submodule-Policy) - Git submodule development rules
+- [AGENTS.md](Agents) - AI agent collaboration guidelines
 
 ---
 

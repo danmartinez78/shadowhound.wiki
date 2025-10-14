@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Web UI Cache Clearing Guide
 
 ## Purpose
@@ -120,4 +112,4 @@ If you're seeing the OLD layout (without Performance Metrics panel), it's defini
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

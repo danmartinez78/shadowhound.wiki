@@ -1,11 +1,3 @@
----
-tags: [development, documentation, proposal]
-status: proposed
-related: []
-summary: >
-  Proposal to reverse the documentation pipeline: author in standard Markdown, generate Obsidian vault for visualization.
----
-
 # Documentation Pipeline Reversal Proposal
 
 ## Current State (As of 2025-10-12)
@@ -42,7 +34,7 @@ Vault:     .obsidian_vault/ (wikilinks)   ← Generated, gitignored
 Output:    docs/ published directly       ← Already standard markdown
 ```
 
-**Authoring format:** Standard markdown `[text](path/to/file.md)`
+**Authoring format:** Standard markdown `[text](File)`
 
 ## Benefits of Reversal
 
@@ -70,7 +62,7 @@ Output:    docs/ published directly       ← Already standard markdown
 
 ### Phase 1: Build Reverse Converter (1-2 hours)
 Create `tools/obsidian_convert.py`:
-- Convert `[text](path.md)` → `[` `[path|text]]` (double brackets)
+- Convert `[text](Path)` → `[` `[path|text]]` (double brackets)
 - Convert `![alt](image.png)` → `![` `[image.png]]` (exclaim + double brackets)
 - Preserve anchors: `#heading` → `#heading`
 - Handle relative paths correctly
@@ -109,7 +101,7 @@ Update `.obsidian/` symlink to point to `.obsidian_vault/.obsidian/`
 Update `AGENTS.md`:
 ```markdown
 ## Authoring Markdown
-- Use **standard markdown links**: `[text](path/to/file.md)`
+- Use **standard markdown links**: `[text](File)`
 - To view in Obsidian: Run `./scripts/generate_obsidian_vault.sh`
 - Graph view available in `.obsidian_vault/` (gitignored)
 ```

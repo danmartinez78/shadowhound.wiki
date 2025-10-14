@@ -1,18 +1,10 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated ROS 2 package documentation hub for ShadowHound.
----
-
 # Autodoc Index
 
 ## Purpose
 Track auto-generated documentation for each ShadowHound ROS 2 package.
 
 ## Prerequisites
-- Completed ROS 2 workspace setup per [ROS 2 Workstation Setup](../ros2_setup.md).
+- Completed ROS 2 workspace setup per [ROS 2 Workstation Setup](Ros2-Setup).
 - Python 3.10+ available for running the autodoc tooling.
 - `docstring_parser` library installed for API documentation extraction.
 
@@ -26,11 +18,11 @@ Track auto-generated documentation for each ShadowHound ROS 2 package.
 
 ### ShadowHound Packages
 
-- [shadowhound_mission_agent](shadowhound_mission_agent.md) - Mission agent for autonomous control
-  - [API Reference](shadowhound_mission_agent_api.md)
-- [shadowhound_skills](shadowhound_skills.md) - Mission-specific skills
-  - [API Reference](shadowhound_skills_api.md)
-- [shadowhound_bringup](shadowhound_bringup.md) - Launch files and configurations
+- [shadowhound_mission_agent](Shadowhound-Mission-Agent) - Mission agent for autonomous control
+  - [API Reference](Shadowhound-Mission-Agent-Api)
+- [shadowhound_skills](Shadowhound-Skills) - Mission-specific skills
+  - [API Reference](Shadowhound-Skills-Api)
+- [shadowhound_bringup](Shadowhound-Bringup) - Launch files and configurations
 
 ## Validation
 - [ ] Script runs without errors and updates package docs.
@@ -40,5 +32,5 @@ Track auto-generated documentation for each ShadowHound ROS 2 package.
 
 ## References
 - `tools/ros2_autodoc.py`
-- [Software Index](../../software/software_hub.md)
-- [Repository README](../../../README.md)
+- [Software Index](Software-Hub)
+- [Repository README](Readme)

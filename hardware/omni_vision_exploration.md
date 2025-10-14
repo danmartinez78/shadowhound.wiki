@@ -1,11 +1,3 @@
----
-tags: [hardware/sensors, research, vision]
-status: draft
-related: []
-summary: >
-  Comprehensive research on 360° omnidirectional vision options for ShadowHound, with focus on DreamVu PAL cameras.
----
-
 # 360° Vision – Comprehensive Options & Plan (v0.9)
 
 ## Purpose
@@ -171,12 +163,12 @@ Accurate calibration ensures:
 - [ ] SDK/ROS2 compatibility verified
 
 ## See Also
-- [Omni Vision Setup](../hardware/omni_vision_sensor_setup.md) — Configuration guide for deployment
-- [Network & Power Topologies](../hardware/network_power_topologies.md) — DreamVu PAL USB wiring (Configuration #3)
-- [Hardware Index](../hardware/hardware_hub.md) — Complete hardware documentation
+- [Omni Vision Setup](Omni-Vision-Sensor-Setup) — Configuration guide for deployment
+- [Network & Power Topologies](Network-Power-Topologies) — DreamVu PAL USB wiring (Configuration #3)
+- [Hardware Index](Hardware-Hub) — Complete hardware documentation
 
 ## References
-- [Hardware Stack Overview](../hardware/hardware_hub.md)
-- [Documentation Index](../index.md)
+- [Hardware Stack Overview](Hardware-Hub)
+- [Documentation Index](Index)
 - DreamVu PAL SDK: https://dreamvu.com/support/
 - DreamVu ROS 2 Driver: https://github.com/DreamVu-ROS/pal_camera_ros2

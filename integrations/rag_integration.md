@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # RAG (Retrieval-Augmented Generation) Integration Guide
 
 ## Purpose
@@ -635,4 +627,4 @@ Your RAG-enhanced agent will be much smarter about your specific robot and missi
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../integrations/integrations_hub.md)
+- [Knowledge Base Index](Integrations-Hub)

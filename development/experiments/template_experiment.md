@@ -1,13 +1,3 @@
----
-tags: [experiment, template]
-status: not-started
-started: YYYY-MM-DD
-completed: YYYY-MM-DD
-related: []
-summary: >
-  One-line description of what this experiment explores
----
-
 # [Experiment Title]
 
 ## Context
@@ -168,7 +158,7 @@ What we believe will work and why.
 
 ## References
 
-- [Related Documentation](../path/to/doc.md)
+- [Related Documentation](Doc)
 - [External Resource](https://example.com)
 - [Related Issue](#123)
 - [Related PR](#456)

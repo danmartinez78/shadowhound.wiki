@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # DIMOS Vision Capabilities - Discovery Notes
 
 ## Purpose
@@ -454,4 +446,4 @@ export ALIBABA_API_KEY="sk-..."  # Get from Alibaba Cloud
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../integrations/integrations_hub.md)
+- [Knowledge Base Index](Integrations-Hub)

@@ -1,11 +1,3 @@
----
-tags: [software, skills, dimos, implementation]
-status: active
-related: [mvp_embodied_ai_platform.md, dimos_integration.md]
-summary: >
-  Inventory of DIMOS skills: current state, known issues, and candidate skills for future implementation
----
-
 # Skills Inventory
 
 ## Purpose
@@ -141,9 +133,9 @@ These skills have been discussed during roadmap planning but have NOT been commi
 - [ ] Skill extension pattern researched and decided
 
 ## See Also
-- **[MVP Roadmap](../project_overview/mvp_embodied_ai_platform.md)** - Mission requirements driving skill needs
-- **[DIMOS Integration](dimos_integration.md)** - Framework integration details
-- **[Software Hub](software_hub.md)** - Package development overview
+- **[MVP Roadmap](Mvp-Embodied-Ai-Platform)** - Mission requirements driving skill needs
+- **[DIMOS Integration](Dimos-Integration)** - Framework integration details
+- **[Software Hub](Software-Hub)** - Package development overview
 
 ## References
 - DIMOS MyUnitreeSkills: `src/dimos-unitree/`

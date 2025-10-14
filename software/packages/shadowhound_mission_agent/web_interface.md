@@ -367,6 +367,6 @@ Planned features:
 
 ## See Also
 
-- [Mission Agent README](README.md) - Main documentation
-- [DIMOS Documentation](../../dimos-unitree/README.md) - Agent framework
+- [Mission Agent README](Readme) - Main documentation
+- [DIMOS Documentation](Readme) - Agent framework
 - [FastAPI Docs](https://fastapi.tiangolo.com/) - Web framework

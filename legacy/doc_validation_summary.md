@@ -1,11 +1,3 @@
----
-tags: [project, documentation]
-status: complete
-related: []
-summary: >
-  Summary of documentation validation and standardization work completed.
----
-
 # Documentation Validation and Standardization - Summary
 
 **Date**: 2025-10-11  

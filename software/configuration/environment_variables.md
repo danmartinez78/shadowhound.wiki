@@ -1,11 +1,3 @@
----
-tags: [software/configuration, reference]
-status: active
-related: []
-summary: >
-  Complete environment variables reference for ShadowHound - robot networking, LLM backends, ROS2 configuration, and deployment settings.
----
-
 # ShadowHound Environment Variables Reference
 
 ## Purpose
@@ -311,4 +303,4 @@ The scripts handle the `ROBOT_IP` translation for SDK compatibility, so you neve
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../../software/software_hub.md)
+- [Knowledge Base Index](Software-Hub)

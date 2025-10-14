@@ -1,12 +1,3 @@
----
-tags: [performance, testing, index]
-status: active
-related: []
-summary: >
-  Performance analysis, benchmarking, and optimization documentation.
-aliases: [Performance Hub]
----
-
 # Performance Documentation
 
 Performance analysis, benchmarking, and system optimization guides for ShadowHound.
@@ -17,7 +8,7 @@ This directory tracks performance characteristics, bottleneck analysis, and opti
 
 ## Documents
 
-- [Performance Analysis Plan](../performance/performance_analysis_plan.md) - Comprehensive performance testing strategy
+- [Performance Analysis Plan](Performance-Analysis-Plan) - Comprehensive performance testing strategy
 
 ## Key Metrics
 
@@ -25,7 +16,7 @@ This directory tracks performance characteristics, bottleneck analysis, and opti
 - Response latency (vLLM vs Ollama vs cloud)
 - Token throughput
 - Memory usage
-- See [LLM Integration Hub](../software/llm/llm_hub.md)
+- See [LLM Integration Hub](Llm-Hub)
 
 ### Robot Control Performance
 - Command execution latency
@@ -45,9 +36,9 @@ This directory tracks performance characteristics, bottleneck analysis, and opti
 - [ ] Optimization efforts measured and validated
 
 ## See Also
-- [LLM Integration](../software/llm/llm_hub.md) - Backend performance tuning
-- [Troubleshooting](../troubleshooting/troubleshooting_hub.md) - Performance debugging
-- [Software Hub](../software/software_hub.md) - Software stack optimization
+- [LLM Integration](Llm-Hub) - Backend performance tuning
+- [Troubleshooting](Troubleshooting-Hub) - Performance debugging
+- [Software Hub](Software-Hub) - Software stack optimization
 
 ## References
-- [Documentation Root](index.md)
+- [Documentation Root](Index)

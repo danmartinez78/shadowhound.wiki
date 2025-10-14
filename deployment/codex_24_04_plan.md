@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Codex 24.04 Enablement Plan
 
 ## Purpose
@@ -62,4 +54,4 @@ By focusing Codex runs on the pure-Python layers, we can continue delivering val
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../deployment/deployment_hub.md)
+- [Knowledge Base Index](Deployment-Hub)

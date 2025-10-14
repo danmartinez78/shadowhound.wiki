@@ -1,13 +1,3 @@
----
-tags: [experiment, dimos, integration, architecture]
-status: complete
-started: 2025-10-05
-completed: 2025-10-09
-related: [../architecture/mission_agent_vs_executor.md, ../software/packages/shadowhound_mission_agent/]
-summary: >
-  Feature branch integrating DIMOS framework, built custom web UI, implemented mission agent architecture, validated on hardware
----
-
 # DIMOS Integration
 
 ## Context
@@ -274,9 +264,9 @@ Robot Layer:        go2_ros2_sdk → Unitree Go2 hardware
 
 ## References
 
-- [Mission Agent vs Executor Architecture](../architecture/mission_agent_vs_executor.md)
-- [Mission Agent Package Docs](../software/packages/shadowhound_mission_agent/)
-- [DIMOS Framework](../../src/dimos-unitree/) (submodule)
+- [Mission Agent vs Executor Architecture](Mission-Agent-Vs-Executor)
+- [Mission Agent Package Docs](Shadowhound-Mission-Agent)
+- [DIMOS Framework](Dimos-unitree) (submodule)
 - Feature branch: `feature/dimos-integration`
 - Merge commit: `f16bda8`
 

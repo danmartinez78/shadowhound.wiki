@@ -1,11 +1,3 @@
----
-tags: [roadmap, local-llm, memory, rag]
-status: active
-related: []
-summary: >
-  Roadmap to fully local AI agent with memory (vLLM + local embeddings).
----
-
 # Roadmap: Fully Local AI Agent with Memory
 
 **Goal:** Robot with local LLM (vLLM) + local memory (RAG) - 100% offline capable

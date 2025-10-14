@@ -1,11 +1,3 @@
----
-tags: [development/cleanup, docs]
-status: complete
-related: []
-summary: >
-  COMPLETE: Inventory of documentation files in repository root with proposed destinations (work executed October 2025).
----
-
 # Project Root Docs Cleanup Draft
 
 ## Purpose

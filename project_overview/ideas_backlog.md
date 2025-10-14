@@ -1,11 +1,3 @@
----
-tags: [planning, ideas, future]
-status: draft
-related: [project_overview/roadmap, development/todo]
-summary: >
-  Nascent ideas, exploratory features, and future work items that are not yet actionable or difficult to prioritize into the roadmap.
----
-
 # Ideas & Future Work Backlog
 
 **Last Updated**: 2025-10-13
@@ -25,8 +17,8 @@ This document captures ideas, exploratory features, and future work that:
 
 ## Prerequisites
 
-- Familiarity with [Roadmap](roadmap.md) Phases 0-4
-- Understanding of [TODO](../development/todo.md) structure
+- Familiarity with [Roadmap](Roadmap) Phases 0-4
+- Understanding of [TODO](Todo) structure
 
 ---
 
@@ -541,12 +533,12 @@ This document captures ideas, exploratory features, and future work that:
 
 ## References
 
-- [Roadmap](roadmap.md) - Phase-by-phase plan
-- [TODO](../development/todo.md) - Active task list
-- [Status Analysis](status_analysis_2025_10.md) - Current state assessment
-- [MVP Plan Pivot](../history/mvp_plan_pivot.md) - WebRTC skills decision
-- [Command Mode Conflict](../history/command_mode_conflict.md) - WebRTC technical analysis
-- [Roadmap Detailed (History)](../history/roadmap_detailed.md) - Original personality/voice planning
+- [Roadmap](Roadmap) - Phase-by-phase plan
+- [TODO](Todo) - Active task list
+- [Status Analysis](Status-Analysis-2025-10) - Current state assessment
+- [MVP Plan Pivot](Mvp-Plan-Pivot) - WebRTC skills decision
+- [Command Mode Conflict](Command-Mode-Conflict) - WebRTC technical analysis
+- [Roadmap Detailed (History)](Roadmap-Detailed) - Original personality/voice planning
 
 ---
 

@@ -1,11 +1,3 @@
----
-tags: [troubleshooting/testing, robot, quickstart]
-status: active
-related: []
-summary: >
-  Quick start guide for testing robot with local LLM (Ollama phi4:14b) - complete setup and validation procedures.
----
-
 # Quick Start: Robot Testing with phi4:14b
 
 **Date**: 2025-10-11  

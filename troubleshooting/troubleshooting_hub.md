@@ -1,12 +1,3 @@
----
-tags: [troubleshooting, index]
-status: active
-related: []
-aliases: [Troubleshooting Index]
-summary: >
-  Troubleshooting index for common ShadowHound failure modes, diagnostic procedures, and recovery steps.
----
-
 # Troubleshooting Index
 
 ## Purpose
@@ -20,13 +11,13 @@ Centralize troubleshooting guides to reduce mean time to recovery across hardwar
 ## Active Troubleshooting Guides
 
 ### Startup & Validation
-- **[Startup Validation Flow](../troubleshooting/startup_validation.md)** — Two-layer LLM backend validation (pre-flight checks + runtime)
+- **[Startup Validation Flow](Startup-Validation)** — Two-layer LLM backend validation (pre-flight checks + runtime)
   - Start script pre-flight checks (fail fast)
   - Mission agent runtime validation
   - Ollama and OpenAI backend validation
 
 ### Robot Testing
-- **[Quick Start: Robot Testing](../troubleshooting/quick_start_robot_test.md)** — Complete testing procedure with local LLM
+- **[Quick Start: Robot Testing](Quick-Start-Robot-Test)** — Complete testing procedure with local LLM
   - GPU setup and monitoring (jtop)
   - Ollama configuration (phi4:14b)
   - End-to-end robot command testing
@@ -36,17 +27,17 @@ Centralize troubleshooting guides to reduce mean time to recovery across hardwar
 
 ### LLM Backend Issues
 **Symptom**: Mission agent fails to start or hangs  
-**Solution**: See [Startup Validation](../troubleshooting/startup_validation.md) for pre-flight checks
+**Solution**: See [Startup Validation](Startup-Validation) for pre-flight checks
 
 **Symptom**: Slow or no responses from LLM  
-**Solution**: Check backend configuration in [Backend Validation](../software/llm/llm_backend_validation.md)
+**Solution**: Check backend configuration in [Backend Validation](Llm-Backend-Validation)
 
 ### Robot Connectivity Issues
 **Symptom**: Robot not responding to commands  
 **Solution**: 
-1. Verify DDS connectivity: [DDS Direct Test](../networking/dds_direct_test.md)
-2. Check WebRTC connection: [WebRTC Direct Test](../networking/webrtc_direct_test.md)
-3. Validate network topology: [Network Topologies](../hardware/network_power_topologies.md)
+1. Verify DDS connectivity: [DDS Direct Test](Dds-Direct-Test)
+2. Check WebRTC connection: [WebRTC Direct Test](Webrtc-Direct-Test)
+3. Validate network topology: [Network Topologies](Network-Power-Topologies)
 
 ### ROS 2 Topic Issues
 **Symptom**: Topics not visible or no data  
@@ -70,9 +61,9 @@ ros2 daemon start
 ## Diagnostic Workflow
 
 ### 1. Identify Subsystem
-- **Hardware**: Power, sensors, networking → See [Hardware Docs](../hardware/hardware_hub.md)
-- **Software**: ROS 2, agent, skills → See [Software Docs](../software/software_hub.md)
-- **Networking**: DDS, WebRTC, WiFi → See [Networking Docs](../networking/networking_hub.md)
+- **Hardware**: Power, sensors, networking → See [Hardware Docs](Hardware-Hub)
+- **Software**: ROS 2, agent, skills → See [Software Docs](Software-Hub)
+- **Networking**: DDS, WebRTC, WiFi → See [Networking Docs](Networking-Hub)
 
 ### 2. Gather Information
 ```bash
@@ -114,15 +105,15 @@ jtop
 - [ ] Cross-links to related docs verified
 
 ## See Also
-- [LLM Backend Validation](../software/llm/llm_backend_validation.md) — Runtime backend health checks
-- [DDS Direct Test](../networking/dds_direct_test.md) — ROS 2 connectivity validation
-- [WebRTC Direct Test](../networking/webrtc_direct_test.md) — Robot WiFi validation
-- [Network Topologies](../hardware/network_power_topologies.md) — Wiring and connectivity reference
-- [Start Script](../software/start_script_reference.md) — Startup sequence and validation
+- [LLM Backend Validation](Llm-Backend-Validation) — Runtime backend health checks
+- [DDS Direct Test](Dds-Direct-Test) — ROS 2 connectivity validation
+- [WebRTC Direct Test](Webrtc-Direct-Test) — Robot WiFi validation
+- [Network Topologies](Network-Power-Topologies) — Wiring and connectivity reference
+- [Start Script](Start-Script-Reference) — Startup sequence and validation
 
 ## References
-- [Documentation Root](../index.md)
-- [Hardware Index](../hardware/hardware_hub.md)
-- [Software Index](../software/software_hub.md)
-- [Networking Index](../networking/networking_hub.md)
+- [Documentation Root](Index)
+- [Hardware Index](Hardware-Hub)
+- [Software Index](Software-Hub)
+- [Networking Index](Networking-Hub)
 - ROS 2 Troubleshooting: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html

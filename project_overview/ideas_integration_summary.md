@@ -1,11 +1,3 @@
----
-tags: [planning, meta]
-status: complete
-related: [ideas_backlog, roadmap, todo]
-summary: >
-  Summary of how user's running todo/ideas list was analyzed and integrated into project planning documents.
----
-
 # Ideas Integration Summary
 
 **Date**: 2025-10-13  
@@ -197,9 +189,9 @@ Should add Phase 0 testing tasks:
 
 ## References
 
-- [Ideas Backlog](ideas_backlog.md) - Full catalog of future work
-- [TODO](../development/todo.md) - Active task list
-- [Roadmap](roadmap.md) - Phase plan
-- [MVP Plan Pivot](../history/mvp_plan_pivot.md) - WebRTC abandonment decision
-- [Command Mode Conflict](../history/command_mode_conflict.md) - WebRTC technical deep-dive
-- [Roadmap Detailed](../history/roadmap_detailed.md) - Historical personality/voice planning
+- [Ideas Backlog](Ideas-Backlog) - Full catalog of future work
+- [TODO](Todo) - Active task list
+- [Roadmap](Roadmap) - Phase plan
+- [MVP Plan Pivot](Mvp-Plan-Pivot) - WebRTC abandonment decision
+- [Command Mode Conflict](Command-Mode-Conflict) - WebRTC technical deep-dive
+- [Roadmap Detailed](Roadmap-Detailed) - Historical personality/voice planning

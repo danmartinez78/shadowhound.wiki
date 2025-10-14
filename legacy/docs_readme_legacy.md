@@ -1,12 +1,3 @@
----
-tags: [project, index]
-status: draft
-related: []
-aliases: [Docs Index, Documentation Index]
-summary: >
-  Landing page for the ShadowHound documentation vault with quick links and navigation.
----
-
 # ShadowHound Documentation
 
 Welcome to the ShadowHound documentation! This guide helps you navigate the complete documentation structure.
@@ -17,117 +8,117 @@ Welcome to the ShadowHound documentation! This guide helps you navigate the comp
 
 New to ShadowHound? Start here:
 
-- **[Quick Start Guide](project_overview/quick_start.md)** - Get up and running in 15 minutes
-- **[Quick Reference](project_overview/quick_reference.md)** - Command cheat sheet and common tasks
-- **[Setup Status](project_overview/setup_status.md)** - Current configuration and readiness
+- **[Quick Start Guide](Quick-Start)** - Get up and running in 15 minutes
+- **[Quick Reference](Quick-Reference)** - Command cheat sheet and common tasks
+- **[Setup Status](Setup-Status)** - Current configuration and readiness
 
 ---
 
 ## 📖 Core Documentation
 
 ### Project Overview
-- [Project Context](project.md) - High-level vision and goals
-- [Architecture Overview](architecture/README.md) - System design and components
-- [TODO List](project_overview/todo.md) - Current tasks and priorities
-- [Roadmap](project_overview/roadmap.md) - Future plans and milestones
+- [Project Context](Project) - High-level vision and goals
+- [Architecture Overview](Readme) - System design and components
+- [TODO List](Todo) - Current tasks and priorities
+- [Roadmap](Roadmap) - Future plans and milestones
 
 ### Hardware
-- [Hardware Setup](hardware/README.md) - Robot and sensor configuration
-- [Network & Power Topologies](hardware/network_power_topologies.md) - Comprehensive wiring and power configurations for all hardware variants
+- [Hardware Setup](Readme) - Robot and sensor configuration
+- [Network & Power Topologies](Network-Power-Topologies) - Comprehensive wiring and power configurations for all hardware variants
 
 ### Software
-- [Software Overview](software/README.md) - Software stack guide
-- [ROS2 Setup](software/ros2_setup.md) - ROS2 installation and configuration
-- [DIMOS Quick Start](software/dimos_quick_start.md) - DIMOS framework guide
-- [Start Script Reference](software/start_script_reference.md) - Launch system guide
+- [Software Overview](Readme) - Software stack guide
+- [ROS2 Setup](Ros2-Setup) - ROS2 installation and configuration
+- [DIMOS Quick Start](Dimos-Quick-Start) - DIMOS framework guide
+- [Start Script Reference](Start-Script-Reference) - Launch system guide
 
 ---
 
 ## 🔧 Configuration
 
 ### Environment & Backends
-- [Environment Variables](software/configuration/environment_variables.md) - All environment settings
-- [Embeddings Auto-Detection](software/configuration/embeddings_auto_detection.md) - Local vs cloud embeddings
+- [Environment Variables](Environment-Variables) - All environment settings
+- [Embeddings Auto-Detection](Embeddings-Auto-Detection) - Local vs cloud embeddings
 
 ### LLM Backends
-- [Backend Quick Reference](software/llm/backend_quick_reference.md) - Choose your LLM backend
-- [Local LLM Integration](software/llm/local_llm_integration_summary.md) - vLLM, Ollama, llama.cpp
-- [Ollama Setup](software/llm/OLLAMA_SETUP.md) - Ollama configuration
-- [vLLM Quickstart](software/llm/vllm_quickstart.md) - vLLM setup on Thor
+- [Backend Quick Reference](Backend-Quick-Reference) - Choose your LLM backend
+- [Local LLM Integration](Local-Llm-Integration-Summary) - vLLM, Ollama, llama.cpp
+- [Ollama Setup](Ollama-Setup) - Ollama configuration
+- [vLLM Quickstart](Vllm-Quickstart) - vLLM setup on Thor
 
 ---
 
 ## 🛠️ Development
 
 ### Getting Started
-- [Development Guide](development/README.md) - Contribution guidelines
-- [DIMOS Development Policy](development/dimos_development_policy.md) - Submodule workflow
-- [Copilot CLI Setup](development/copilot_cli_setup.md) - AI assistant setup
+- [Development Guide](Readme) - Contribution guidelines
+- [DIMOS Development Policy](Dimos-Development-Policy) - Submodule workflow
+- [Copilot CLI Setup](Copilot-Cli-Setup) - AI assistant setup
 
 ### Agent System
-- [Agent Architecture](software/agent/dimos_agent_architecture.md) - Agent design
-- [Agent Tasks](software/agent/agent_tasks.md) - Agent capabilities
-- [Agent Refactor Analysis](software/agent/agent_refactor_analysis.md) - Recent changes
+- [Agent Architecture](Dimos-Agent-Architecture) - Agent design
+- [Agent Tasks](Agent-Tasks) - Agent capabilities
+- [Agent Refactor Analysis](Agent-Refactor-Analysis) - Recent changes
 
 ### Integrations
-- [DIMOS Integration](integrations/dimos_integration.md) - DIMOS framework integration
-- [Vision Integration](integrations/vision_integration_design.md) - VLM and camera setup
-- [RAG Integration](integrations/rag_integration.md) - Semantic memory
-- [ChatGPT Integration](integrations/chatgpt_integration.md) - OpenAI API usage
+- [DIMOS Integration](Dimos-Integration) - DIMOS framework integration
+- [Vision Integration](Vision-Integration-Design) - VLM and camera setup
+- [RAG Integration](Rag-Integration) - Semantic memory
+- [ChatGPT Integration](Chatgpt-Integration) - OpenAI API usage
 
 ### Web Interface
-- [Web Interface Integration](software/web/web_interface_integration.md) - Dashboard setup
-- [WebRTC Configuration](software/web/webrtc_configuration.md) - Real-time video
-- [UI Redesign Summary](software/web/ui_redesign_summary.md) - Current UI state
+- [Web Interface Integration](Web-Interface-Integration) - Dashboard setup
+- [WebRTC Configuration](Webrtc-Configuration) - Real-time video
+- [UI Redesign Summary](Ui-Redesign-Summary) - Current UI state
 
 ---
 
 ## 🐛 Troubleshooting
 
 ### Common Issues
-- [Troubleshooting Guide](troubleshooting/README.md) - Debug procedures
-- [Mission Agent Troubleshooting](troubleshooting/troubleshooting_mission_agent.md) - Agent issues
-- [Debugging Robot Commands](troubleshooting/debugging_robot_commands.md) - Robot control issues
-- [Topic Diagnostics](troubleshooting/topic_diagnostics.md) - ROS2 topic debugging
+- [Troubleshooting Guide](Readme) - Debug procedures
+- [Mission Agent Troubleshooting](Troubleshooting-Mission-Agent) - Agent issues
+- [Debugging Robot Commands](Debugging-Robot-Commands) - Robot control issues
+- [Topic Diagnostics](Topic-Diagnostics) - ROS2 topic debugging
 
 ### Known Issues
-- [Command Mode Conflict](troubleshooting/command_mode_conflict.md) - Terminal input issues
-- [Issue Tracker](issues/README.md) - Documented bugs and workarounds
+- [Command Mode Conflict](Command-Mode-Conflict) - Terminal input issues
+- [Issue Tracker](Readme) - Documented bugs and workarounds
 
 ---
 
 ## 📊 API Reference
 
 ### Auto-Generated Documentation
-- [API Index](software/autodoc/_index.md) - All package documentation
-- [Mission Agent API](software/autodoc/shadowhound_mission_agent_api.md) - Mission executor
-- [Skills API](software/autodoc/shadowhound_skills_api.md) - Robot skills
+- [API Index](Index) - All package documentation
+- [Mission Agent API](Shadowhound-Mission-Agent-Api) - Mission executor
+- [Skills API](Shadowhound-Skills-Api) - Robot skills
 
 ### ROS2 Packages
-- [shadowhound_mission_agent](software/autodoc/shadowhound_mission_agent.md)
-- [shadowhound_skills](software/autodoc/shadowhound_skills.md)
-- [shadowhound_bringup](software/autodoc/shadowhound_bringup.md)
+- [shadowhound_mission_agent](Shadowhound-Mission-Agent)
+- [shadowhound_skills](Shadowhound-Skills)
+- [shadowhound_bringup](Shadowhound-Bringup)
 
 ---
 
 ## 🗺️ Navigation by Topic
 
 ### Architecture & Design
-- [Architecture](architecture/)
+- [Architecture](Architecture)
   - System architecture
   - Camera architecture
   - Deployment topology
   - Architecture clarifications
 
 ### Deployment
-- [Deployment](deployment/)
+- [Deployment](Deployment)
   - Laptop setup
   - Orchestrated launch
   - Environment strategies
   - Deployment sync
 
 ### Development Process
-- [Development](development/)
+- [Development](Development)
   - Development tracking
   - Branch consolidation
   - Auto-update system
@@ -135,23 +126,23 @@ New to ShadowHound? Start here:
   - QOL improvements
 
 ### Historical Records
-- [History](history/)
+- [History](History)
   - Merge summaries
   - EOD summaries
   - Migration notes
 
 ### Research & Experiments
-- [Research](research/)
+- [Research](Research)
   - Development log
   - Experimental features
 
 ### Simulation
-- [Simulation](simulation/)
+- [Simulation](Simulation)
   - Gazebo setup
   - Mock environments
 
 ### Networking
-- [Networking](networking/)
+- [Networking](Networking)
   - WebRTC direct test
   - Network configuration
 
@@ -160,7 +151,7 @@ New to ShadowHound? Start here:
 ## 📝 Documentation Standards
 
 ### Writing Guidelines
-- Use [Obsidian-style wikilinks](AGENTS.md) for cross-references
+- Use [Obsidian-style wikilinks](Agents) for cross-references
 - Include YAML front-matter in all docs:
   ```yaml
   ---
@@ -171,7 +162,7 @@ New to ShadowHound? Start here:
     Brief description
   ---
   ```
-- Follow the [page template](_templates/page.md)
+- Follow the [page template](Page)
 
 ### Organization
 - Keep root directory minimal (< 10 files)
@@ -200,8 +191,8 @@ New to ShadowHound? Start here:
 ## 📞 Getting Help
 
 1. **Search Documentation**: Use Ctrl+F or GitHub search
-2. **Check Troubleshooting**: [troubleshooting/README.md](troubleshooting/README.md)
-3. **Review Known Issues**: [issues/](issues/)
+2. **Check Troubleshooting**: [troubleshooting/README.md](Readme)
+3. **Review Known Issues**: [issues/](Issues)
 4. **Ask the Team**: Create a GitHub Issue
 5. **Development Chat**: Check project communication channels
 
@@ -211,13 +202,13 @@ New to ShadowHound? Start here:
 
 | Topic | Link |
 |-------|------|
-| Get Started | [Quick Start](project_overview/quick_start.md) |
-| Environment Setup | [Environment Variables](software/configuration/environment_variables.md) |
-| Run Robot | [Start Script](software/start_script_reference.md) |
-| Choose LLM Backend | [Backend Guide](software/llm/backend_quick_reference.md) |
-| Debug Issues | [Troubleshooting](troubleshooting/README.md) |
-| Contribute | [Development Guide](development/README.md) |
-| API Reference | [Autodoc Index](software/autodoc/_index.md) |
+| Get Started | [Quick Start](Quick-Start) |
+| Environment Setup | [Environment Variables](Environment-Variables) |
+| Run Robot | [Start Script](Start-Script-Reference) |
+| Choose LLM Backend | [Backend Guide](Backend-Quick-Reference) |
+| Debug Issues | [Troubleshooting](Readme) |
+| Contribute | [Development Guide](Readme) |
+| API Reference | [Autodoc Index](Index) |
 
 ---
 

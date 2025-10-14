@@ -1,11 +1,3 @@
----
-tags: [development, quickref, status]
-status: active
-related: [devlog.md, project_history_oct_2025.md]
-summary: >
-  Last 5 days of development - quick reference for agents and developers
----
-
 # Recent Work - Last 5 Days
 
 **Purpose**: Quick reference for agents to understand recent context  

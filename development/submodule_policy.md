@@ -1,11 +1,3 @@
----
-tags: [development/policy, git, submodules]
-status: active
-related: []
-summary: >
-  Git submodule management policy for ShadowHound - standard git workflow, never edit DIMOS in submodule directory.
----
-
 # Git Submodule Policy
 
 ## Repository Management: Git Submodules (Not vcs!)
@@ -206,12 +198,12 @@ All documentation should be in `docs/` with snake_case names:
 **Remember:** Submodules are separate repos. Treat them as read-only dependencies!
 
 ## See Also
-- [DIMOS Development Policy](../development/dimos_development_policy.md) — Principled workflow for DIMOS changes
-- [DIMOS Branch Consolidation](../development/dimos_branch_consolidation.md) — Fixing divergent branches
-- [Development Index](../development/development_hub.md) — Complete development documentation
+- [DIMOS Development Policy](Dimos-Development-Policy) — Principled workflow for DIMOS changes
+- [DIMOS Branch Consolidation](Dimos-Branch-Consolidation) — Fixing divergent branches
+- [Development Index](Development-Hub) — Complete development documentation
 
 ## References
-- [Documentation Root](../index.md)
+- [Documentation Root](Index)
 - Git Submodules Documentation: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 - DIMOS Fork: https://github.com/danmartinez78/dimos-unitree
 

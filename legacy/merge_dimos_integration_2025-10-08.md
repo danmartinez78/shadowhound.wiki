@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Merge Summary: feature/dimos-integration → dev
 
 ## Purpose
@@ -171,10 +163,10 @@ camera_qos = QoSProfile(
 
 ## 📚 Related Documentation
 
-- [AGENT_ARCHITECTURE.md](../src/shadowhound_mission_agent/AGENT_ARCHITECTURE.md) - Mission executor design
-- [WEB_INTERFACE.md](../src/shadowhound_mission_agent/WEB_INTERFACE.md) - Web UI architecture
-- [DEPLOYMENT_TOPOLOGY.md](./DEPLOYMENT_TOPOLOGY.md) - Environment differences
-- [MULTI_STEP_EXECUTION_ISSUE.md](./MULTI_STEP_EXECUTION_ISSUE.md) - PlanningAgent details
+- [AGENT_ARCHITECTURE.md](Agent-Architecture) - Mission executor design
+- [WEB_INTERFACE.md](Web-Interface) - Web UI architecture
+- [DEPLOYMENT_TOPOLOGY.md](Deployment-Topology) - Environment differences
+- [MULTI_STEP_EXECUTION_ISSUE.md](Multi-Step-Execution-Issue) - PlanningAgent details
 
 ---
 
@@ -200,4 +192,4 @@ camera_qos = QoSProfile(
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

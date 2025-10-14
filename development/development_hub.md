@@ -1,12 +1,3 @@
----
-tags: [development, index]
-status: active
-related: []
-aliases: [Development Index]
-summary: >
-  Development documentation index covering policies, workflows, contribution guidelines, and process documentation.
----
-
 # Development Index
 
 ## Purpose
@@ -15,38 +6,38 @@ Central hub for ShadowHound development policies, workflows, and contributor gui
 ## Prerequisites
 - Familiarity with git and ROS 2 development workflows
 - Access to the ShadowHound repository
-- Understanding of the project architecture (see [Architecture Index](../architecture/architecture_hub.md))
+- Understanding of the project architecture (see [Architecture Index](Architecture-Hub))
 
 ## Active Policies & Workflows
 
 ### Collaboration & Velocity
-- **[Cloud Agent Workflow](../development/cloud_agent_workflow.md)** — ⭐ High-velocity development with GitHub Copilot cloud agents
-- **[Merge Checklist](../development/merge_checklist.md)** — Template and example for feature branch merges
+- **[Cloud Agent Workflow](Cloud-Agent-Workflow)** — ⭐ High-velocity development with GitHub Copilot cloud agents
+- **[Merge Checklist](Merge-Checklist)** — Template and example for feature branch merges
 
 ### Git & Submodule Management
-- **[Git Submodule Policy](../development/submodule_policy.md)** — Standard git workflow for submodules (not vcstool)
-- **[DIMOS Development Policy](../development/dimos_development_policy.md)** — Never edit DIMOS in submodule directory; principled workflow
-- **[DIMOS Branch Consolidation](../development/dimos_branch_consolidation.md)** — Plan for consolidating divergent branches
+- **[Git Submodule Policy](Submodule-Policy)** — Standard git workflow for submodules (not vcstool)
+- **[DIMOS Development Policy](Dimos-Development-Policy)** — Never edit DIMOS in submodule directory; principled workflow
+- **[DIMOS Branch Consolidation](Dimos-Branch-Consolidation)** — Plan for consolidating divergent branches
 
 ### Documentation Standards
-- **[Per-Directory Review Plan](../development/per_directory_review_plan.md)** — Systematic documentation cleanup with Obsidian graph optimization
-- **[Documentation Cleanup Plan](../development/cleanup_plan.md)** — Master plan for docs organization and GitHub Wiki
-- **[PR Checklist: Docs](../development/pr_checklist_docs_cleanup.md)** — Pull request checklist for documentation changes
+- **[Per-Directory Review Plan](Per-Directory-Review-Plan)** — Systematic documentation cleanup with Obsidian graph optimization
+- **[Documentation Cleanup Plan](Cleanup-Plan)** — Master plan for docs organization and GitHub Wiki
+- **[PR Checklist: Docs](Pr-Checklist-Docs-Cleanup)** — Pull request checklist for documentation changes
 
 ### Development Tracking
-- **[TODO List](../development/todo.md)** — Active development tasks and priorities
+- **[TODO List](Todo)** — Active development tasks and priorities
 
 ## Completed Work
 
 ### Cleanup Inventories
-- **[Docs Root Cleanup](../development/doc_root_cleanup.md)** — Completed inventory and organization (October 2025)
-- **[Project Root Cleanup](../development/project_root_docs_cleanup.md)** — Completed inventory and organization (October 2025)
+- **[Docs Root Cleanup](Doc-Root-Cleanup)** — Completed inventory and organization (October 2025)
+- **[Project Root Cleanup](Project-Root-Docs-Cleanup)** — Completed inventory and organization (October 2025)
 
 ## Key Principles
 
 ### DIMOS Development
 > **CRITICAL:** Never edit DIMOS files in the ShadowHound submodule directory (`src/dimos-unitree/`).
-> All DIMOS development must happen in a separate clone. See [DIMOS Development Policy](../development/dimos_development_policy.md).
+> All DIMOS development must happen in a separate clone. See [DIMOS Development Policy](Dimos-Development-Policy).
 
 ### Documentation Standards
 - Use Obsidian-style wikilinks for internal references
@@ -76,13 +67,13 @@ Central hub for ShadowHound development policies, workflows, and contributor gui
    ```
 
 3. Follow platform-specific setup guides:
-   - [ROS 2 Setup](../software/ros2_setup.md)
-   - [DIMOS Quick Start](../integrations/quickstart_dimos.md)
+   - [ROS 2 Setup](Ros2-Setup)
+   - [DIMOS Quick Start](Quickstart-Dimos)
 
 ### Contributing Documentation
 1. Create feature branch: `git checkout -b docs/<description>`
-2. Follow [review plan guidelines](../development/per_directory_review_plan.md)
-3. Use [PR checklist](../development/pr_checklist_docs_cleanup.md) before submitting
+2. Follow [review plan guidelines](Per-Directory-Review-Plan)
+3. Use [PR checklist](Pr-Checklist-Docs-Cleanup) before submitting
 4. Validate wikilinks: `python tools/validate_wikilinks.py --docs docs`
 
 ### Working with DIMOS
@@ -90,7 +81,7 @@ Central hub for ShadowHound development policies, workflows, and contributor gui
 2. Make changes in separate DIMOS clone
 3. Push changes and create PR in dimos-unitree repo
 4. Update submodule pointer in ShadowHound after merge
-5. See [full policy](../development/dimos_development_policy.md) for details
+5. See [full policy](Dimos-Development-Policy) for details
 
 ## Validation
 - [ ] All active policies reviewed and up-to-date
@@ -99,13 +90,13 @@ Central hub for ShadowHound development policies, workflows, and contributor gui
 - [ ] Legacy content archived appropriately
 
 ## See Also
-- [Architecture Documentation](../architecture/architecture_hub.md) — System design and components
-- [Software Documentation](../software/software_hub.md) — ROS 2 packages and configuration
-- [Project Overview](../project_overview/project_overview_hub.md) — Planning, status, and quick-start guides
-- [Documentation Root](../development/development_hub.md) — Complete documentation map
+- [Architecture Documentation](Architecture-Hub) — System design and components
+- [Software Documentation](Software-Hub) — ROS 2 packages and configuration
+- [Project Overview](Project-Overview-Hub) — Planning, status, and quick-start guides
+- [Documentation Root](Development-Hub) — Complete documentation map
 
 ## References
-- [Documentation Root](../development/development_hub.md)
+- [Documentation Root](Development-Hub)
 - Git Submodules Documentation: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 - Obsidian Documentation: https://help.obsidian.md/
 - GitHub Wiki Best Practices

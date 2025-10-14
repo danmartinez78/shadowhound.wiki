@@ -1,11 +1,3 @@
----
-tags: [development/policy, dimos, git]
-status: active
-related: []
-summary: >
-  Plan to consolidate divergent DIMOS branches and establish principled workflow.
----
-
 # DIMOS Branch Consolidation Plan
 
 ## Problem Statement
@@ -278,13 +270,13 @@ If you MUST make a quick fix in the submodule:
 - [ ] Regular syncs with upstream DIMOS main/dev
 
 ## See Also
-- [DIMOS Development Policy](../development/dimos_development_policy.md) — Principled workflow to prevent divergence
-- [Git Submodule Policy](../development/submodule_policy.md) — Never edit submodules directly
-- [Development Index](../development/development_hub.md) — Complete development documentation
+- [DIMOS Development Policy](Dimos-Development-Policy) — Principled workflow to prevent divergence
+- [Git Submodule Policy](Submodule-Policy) — Never edit submodules directly
+- [Development Index](Development-Hub) — Complete development documentation
 
 ## References
-- [Submodule Policy](../development/submodule_policy.md) — Never edit submodules policy
-- [DIMOS Development Policy](../development/dimos_development_policy.md) — Established workflow
+- [Submodule Policy](Submodule-Policy) — Never edit submodules policy
+- [DIMOS Development Policy](Dimos-Development-Policy) — Established workflow
 - DIMOS Fork: https://github.com/danmartinez78/dimos-unitree
 - ShadowHound: https://github.com/danmartinez78/shadowhound
 - Upstream DIMOS: https://github.com/dimensionalOS/dimos-unitree

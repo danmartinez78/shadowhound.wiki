@@ -1,11 +1,3 @@
----
-tags: [software/web, networking, webrtc, configuration]
-status: active
-related: []
-summary: >
-  Complete WebRTC configuration guide for GO2 robot WiFi communication, high-level API access, and dual-protocol architecture.
----
-
 # WebRTC Configuration Guide
 
 ## Purpose
@@ -14,7 +6,7 @@ Configure WebRTC-based communication with the Unitree GO2 robot for high-level A
 ## Prerequisites
 - GO2 robot on WiFi network
 - Understanding of dual-protocol architecture (DDS + WebRTC)
-- Network configuration (see [Networking Documentation](../../networking/networking_hub.md))
+- Network configuration (see [Networking Documentation](Networking-Hub))
 
 ## Overview
 
@@ -448,4 +440,4 @@ Before launching with WebRTC mode:
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../../software/software_hub.md)
+- [Knowledge Base Index](Software-Hub)

@@ -1,14 +1,6 @@
----
-tags: [development, workflow, quick-reference]
-status: active
-related: [cloud_agent_workflow.md, development_hub.md]
-summary: >
-  Quick reference card for using GitHub Copilot cloud agents for high-velocity development.
----
-
 # Cloud Agent Quick Start
 
-**TL;DR**: Use GitHub Copilot cloud agents for well-defined, time-consuming tasks to achieve 8-10x velocity gains. Full details: [Cloud Agent Workflow](cloud_agent_workflow.md)
+**TL;DR**: Use GitHub Copilot cloud agents for well-defined, time-consuming tasks to achieve 8-10x velocity gains. Full details: [Cloud Agent Workflow](Cloud-Agent-Workflow)
 
 ---
 
@@ -243,7 +235,7 @@ After each cloud agent task, note:
 
 ## Need Help?
 
-- 📖 **Full Workflow**: [Cloud Agent Workflow](cloud_agent_workflow.md)
+- 📖 **Full Workflow**: [Cloud Agent Workflow](Cloud-Agent-Workflow)
 - 💬 **Questions**: Ask in issue comments or team chat
 - 📝 **Updates**: Improve this doc with your learnings!
 

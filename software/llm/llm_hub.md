@@ -1,12 +1,3 @@
----
-tags: [software/llm, index]
-status: active
-related: []
-aliases: [LLM Documentation Index]
-summary: >
-  Local LLM integration documentation - vLLM, Ollama setup, benchmarking, and backend validation.
----
-
 # LLM Integration Documentation
 
 ## Purpose
@@ -20,54 +11,54 @@ Central hub for local LLM backend documentation covering vLLM deployment, Ollama
 ## Quick Start Guides
 
 ### Production (Recommended)
-- **[vLLM Quick Start](../../software/llm/vllm_quickstart.md)** — Deploy Hermes-2-Pro on Thor using NVIDIA's official container
+- **[vLLM Quick Start](Vllm-Quickstart)** — Deploy Hermes-2-Pro on Thor using NVIDIA's official container
 
 ### Alternative Backends
-- **[Ollama Setup](../../software/llm/ollama_setup.md)** — Alternative local LLM backend (24x faster than cloud)
-- **[Ollama Backend Integration](../../software/llm/ollama_backend_integration.md)** — Integration details
-- **[llama.cpp Migration](../../software/llm/llama_cpp_migration.md)** — Migration from llama.cpp
+- **[Ollama Setup](Ollama-Setup)** — Alternative local LLM backend (24x faster than cloud)
+- **[Ollama Backend Integration](Ollama-Backend-Integration)** — Integration details
+- **[llama.cpp Migration](Llama-Cpp-Migration)** — Migration from llama.cpp
 
 ## Backend Selection & Validation
 
 ### Validation & Testing
-- **[LLM Backend Validation](../../software/llm/llm_backend_validation.md)** — Startup validation system
-- **[Backend Validation Summary](../../software/llm/backend_validation_summary.md)** — Validation results
-- **[Backend Quick Reference](../../software/llm/backend_quick_reference.md)** — Quick command reference
-- **[Ollama Testing Guide](../../software/llm/testing_guide_ollama.md)** — Test procedures
+- **[LLM Backend Validation](Llm-Backend-Validation)** — Startup validation system
+- **[Backend Validation Summary](Backend-Validation-Summary)** — Validation results
+- **[Backend Quick Reference](Backend-Quick-Reference)** — Quick command reference
+- **[Ollama Testing Guide](Testing-Guide-Ollama)** — Test procedures
 
 ### Model Selection
-- **[Ollama Models](../../software/llm/ollama_models.md)** — Available models overview
-- **[Ollama Model Selection](../../software/llm/ollama_model_selection.md)** — Choosing the right model
-- **[Ollama Model Comparison](../../software/llm/ollama_model_comparison.md)** — Performance comparison
+- **[Ollama Models](Ollama-Models)** — Available models overview
+- **[Ollama Model Selection](Ollama-Model-Selection)** — Choosing the right model
+- **[Ollama Model Comparison](Ollama-Model-Comparison)** — Performance comparison
 
 ## Performance & Benchmarking
 
 ### Benchmarking Guides
-- **[Ollama Benchmarking](../../software/llm/ollama_benchmarking.md)** — Benchmark methodology
-- **[Benchmark Results](../../software/llm/ollama_benchmark_results.md)** — Performance data
-- **[Benchmark Memory Management](../../software/llm/ollama_benchmark_memory_management.md)** — Memory optimization
-- **[Quality Scoring Summary](../../software/llm/quality_scoring_summary.md)** — Quality metrics
-- **[Ollama Quality Scoring](../../software/llm/ollama_quality_scoring.md)** — Detailed scoring
+- **[Ollama Benchmarking](Ollama-Benchmarking)** — Benchmark methodology
+- **[Benchmark Results](Ollama-Benchmark-Results)** — Performance data
+- **[Benchmark Memory Management](Ollama-Benchmark-Memory-Management)** — Memory optimization
+- **[Quality Scoring Summary](Quality-Scoring-Summary)** — Quality metrics
+- **[Ollama Quality Scoring](Ollama-Quality-Scoring)** — Detailed scoring
 
 ### Thor-Specific Notes
-- **[Thor Resources](../../software/llm/thor_resources.md)** — Thor GPU/memory specs
-- **[Thor Performance Notes](../../software/llm/thor_performance_notes.md)** — Performance observations
-- **[Security Analysis (jtop)](../../software/llm/security_analysis_jtop.md)** — Security considerations
+- **[Thor Resources](Thor-Resources)** — Thor GPU/memory specs
+- **[Thor Performance Notes](Thor-Performance-Notes)** — Performance observations
+- **[Security Analysis (jtop)](Security-Analysis-Jtop)** — Security considerations
 
 ## Deployment & Operations
 
 ### Deployment
-- **[Ollama Deployment Checklist](../../software/llm/ollama_deployment_checklist.md)** — Pre-deployment verification
-- **[Feature Complete (Ollama)](../../software/llm/feature_complete_ollama.md)** — Feature status
-- **[Local AI Implementation Status](../../software/llm/local_ai_implementation_status.md)** — Overall status
+- **[Ollama Deployment Checklist](Ollama-Deployment-Checklist)** — Pre-deployment verification
+- **[Feature Complete (Ollama)](Feature-Complete-Ollama)** — Feature status
+- **[Local AI Implementation Status](Local-Ai-Implementation-Status)** — Overall status
 
 ### Integration
-- **[Local LLM Integration Summary](../../software/llm/local_llm_integration_summary.md)** — Integration overview
-- **[Local LLM Memory Roadmap](../../software/llm/local_llm_memory_roadmap.md)** — Memory/RAG roadmap
-- **[Ollama Status & TODOs](../../software/llm/ollama_status_and_todos.md)** — Current status and tasks
+- **[Local LLM Integration Summary](Local-Llm-Integration-Summary)** — Integration overview
+- **[Local LLM Memory Roadmap](Local-Llm-Memory-Roadmap)** — Memory/RAG roadmap
+- **[Ollama Status & TODOs](Ollama-Status-And-Todos)** — Current status and tasks
 
 ### Authentication & Configuration
-- **[vLLM HuggingFace Auth](../../software/llm/vllm_huggingface_auth.md)** — Authentication setup (if needed)
+- **[vLLM HuggingFace Auth](Vllm-Huggingface-Auth)** — Authentication setup (if needed)
 
 ## Architecture Overview
 
@@ -124,13 +115,13 @@ ros2 launch shadowhound_bringup mission_agent.launch.py
 - [ ] Performance metrics up-to-date
 
 ## See Also
-- [Environment Variables](../configuration/environment_variables.md) — LLM backend configuration
-- [Agent Architecture](../agent/dimos_agent_architecture.md) — How agent uses LLMs
-- [Hardware Topologies](../../hardware/network_power_topologies.md) — Thor power/network setup
-- [Software Index](../../software/software_hub.md) — Complete software documentation
+- [Environment Variables](Environment-Variables) — LLM backend configuration
+- [Agent Architecture](Dimos-Agent-Architecture) — How agent uses LLMs
+- [Hardware Topologies](Network-Power-Topologies) — Thor power/network setup
+- [Software Index](Software-Hub) — Complete software documentation
 
 ## References
-- [Documentation Root](../../index.md)
+- [Documentation Root](Index)
 - vLLM Documentation: https://docs.vllm.ai/
 - Ollama Documentation: https://ollama.ai/
 - Hermes-2-Pro Model: https://huggingface.co/NousResearch/Hermes-2-Pro-Llama-3-8B

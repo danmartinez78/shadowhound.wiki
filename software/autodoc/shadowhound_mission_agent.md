@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for shadowhound_mission_agent.
----
-
 # shadowhound_mission_agent Package
 
 ## Package Metadata
@@ -29,7 +21,7 @@ ShadowHound mission agent for autonomous robot control using DIMOS framework
 
 ## Prerequisites
 
-- ROS 2 workspace configured per [ROS 2 Workstation Setup](../ros2_setup.md).
+- ROS 2 workspace configured per [ROS 2 Workstation Setup](Ros2-Setup).
 
 ## Steps
 
@@ -46,4 +38,4 @@ ShadowHound mission agent for autonomous robot control using DIMOS framework
 ## References
 
 - Source directory: `src/shadowhound_mission_agent`
-- [Return to Autodoc Index](_index.md)
+- [Return to Autodoc Index](Index)

@@ -1,11 +1,3 @@
----
-tags: [integrations, dimos, reference]
-status: active
-related: [dimos_capabilities, dimos_integration]
-summary: >
-  Quick reference hub for DIMOS framework documentation - points to upstream and local resources.
----
-
 # DIMOS Documentation Hub
 
 **Last Updated**: 2025-10-13  
@@ -18,7 +10,7 @@ Central index for all DIMOS framework documentation. Points to upstream sources 
 ## Prerequisites
 
 - DIMOS submodule initialized: `git submodule update --init --recursive`
-- Understanding of [Project Architecture](../architecture/architecture_hub.md)
+- Understanding of [Project Architecture](Architecture-Hub)
 
 ---
 
@@ -39,32 +31,32 @@ Central index for all DIMOS framework documentation. Points to upstream sources 
 
 #### Essential Reads
 
-1. **[DIMOS README](../../src/dimos-unitree/README.md)** - Start here!
+1. **[DIMOS README](Readme)** - Start here!
    - Quick start guide
    - Docker setup
    - Python installation
    - Project structure
    - Basic examples
 
-2. **[Robot README](../../src/dimos-unitree/dimos/robot/unitree/README.md)** - Unitree Go2 specifics
+2. **[Robot README](Readme)** - Unitree Go2 specifics
    - Hardware setup
    - ROS2 SDK integration
    - WebRTC configuration
 
-3. **[Web Interface README](../../src/dimos-unitree/dimos/web/README.md)** - Web UI
+3. **[Web Interface README](Readme)** - Web UI
    - Interface setup
    - Development mode
    - API endpoints
 
-4. **[Simulation README](../../src/dimos-unitree/dimos/simulation/README.md)** - Genesis/Isaac Sim
+4. **[Simulation README](Readme)** - Genesis/Isaac Sim
    - Simulation environments
    - Testing without hardware
 
 ### GitHub Issue Tracker
 
-**Documentation Enhancement Issue**: [Create issue from draft](dimos_documentation_issue_draft.md)
+**Documentation Enhancement Issue**: [Create issue from draft](Dimos-Documentation-Issue-Draft)
 
-We've drafted a comprehensive documentation enhancement request for upstream. See [issue draft](dimos_documentation_issue_draft.md) for details.
+We've drafted a comprehensive documentation enhancement request for upstream. See [issue draft](Dimos-Documentation-Issue-Draft) for details.
 
 ---
 
@@ -74,33 +66,33 @@ These are our working notes and guides while upstream documentation is being imp
 
 ### Getting Started
 
-- **[DIMOS Quick Start](../software/dimos_quick_start.md)** - ShadowHound-specific setup
-- **[DIMOS Integration](dimos_integration.md)** - How we integrate DIMOS
-- **[DIMOS Development Policy](../development/dimos_development_policy.md)** - How to modify DIMOS safely
+- **[DIMOS Quick Start](Dimos-Quick-Start)** - ShadowHound-specific setup
+- **[DIMOS Integration](Dimos-Integration)** - How we integrate DIMOS
+- **[DIMOS Development Policy](Dimos-Development-Policy)** - How to modify DIMOS safely
 
 ### Capabilities & Features
 
-- **[DIMOS Capabilities](dimos_capabilities.md)** - ⭐ **40+ Skills Catalog**
+- **[DIMOS Capabilities](Dimos-Capabilities)** - ⭐ **40+ Skills Catalog**
   - Locomotion skills (BalanceStand, Sit, etc.)
   - Dynamic maneuvers (FrontFlip, Handstand, etc.)
   - Expressive behaviors (Hello, Dance, etc.)
   - Navigation skills (TrajectoryFollow, etc.)
   - System skills (GetState, Trigger, etc.)
 
-- **[DIMOS Vision Capabilities](dimos_vision_capabilities.md)** - VLM integration
+- **[DIMOS Vision Capabilities](Dimos-Vision-Capabilities)** - VLM integration
   - Qwen VLM support
   - Scene understanding
   - Object detection
 
-- **[DIMOS Agent Architecture](../software/agent/dimos_agent_architecture.md)** - Agent system design
+- **[DIMOS Agent Architecture](Dimos-Agent-Architecture)** - Agent system design
   - OpenAIAgent, PlanningAgent, ClaudeAgent
   - Agent chaining patterns
   - Observable streams
 
 ### Development Guides
 
-- **[DIMOS Branch Consolidation](../development/dimos_branch_consolidation.md)** - Branch management
-- **[DIMOS Submodule Modifications](../troubleshooting/dimos_submodule_modifications.md)** - Troubleshooting submodule issues
+- **[DIMOS Branch Consolidation](Dimos-Branch-Consolidation)** - Branch management
+- **[DIMOS Submodule Modifications](Dimos-Submodule-Modifications)** - Troubleshooting submodule issues
 
 ---
 
@@ -127,7 +119,7 @@ skills = MyUnitreeSkills(robot=robot)
 skills.create_instance("Move", x=0.3, duration=2.0)()
 ```
 
-**Full Skills List**: See [DIMOS Capabilities](dimos_capabilities.md)
+**Full Skills List**: See [DIMOS Capabilities](Dimos-Capabilities)
 
 ---
 
@@ -217,14 +209,14 @@ agent = OpenAIAgent(
 ### "How do I...?"
 
 **See available skills?**
-→ [DIMOS Capabilities](dimos_capabilities.md) - Full catalog
+→ [DIMOS Capabilities](Dimos-Capabilities) - Full catalog
 
 **Create a custom skill?**
 → Look at `src/dimos-unitree/dimos/robot/unitree/unitree_skills.py` lines 156-202  
 → Inherit from `AbstractRobotSkill`, define parameters with Pydantic
 
 **Use a specific agent?**
-→ [DIMOS Agent Architecture](../software/agent/dimos_agent_architecture.md)  
+→ [DIMOS Agent Architecture](Dimos-Agent-Architecture)  
 → `src/dimos-unitree/dimos/agents/agent.py` - Source code with docstrings
 
 **Chain multiple agents?**
@@ -233,15 +225,15 @@ agent = OpenAIAgent(
 
 **Integrate with ROS2?**
 → `src/dimos-unitree/dimos/robot/ros_control.py` - ROS interface  
-→ [DIMOS Integration](dimos_integration.md)
+→ [DIMOS Integration](Dimos-Integration)
 
 **Set up memory?**
 → `src/dimos-unitree/dimos/agents/memory/chroma_impl.py`  
-→ [Local LLM Memory Roadmap](../software/llm/local_llm_memory_roadmap.md)
+→ [Local LLM Memory Roadmap](Local-Llm-Memory-Roadmap)
 
 **Debug WebRTC issues?**
-→ [WebRTC Configuration](../software/web/webrtc_configuration.md)  
-→ [DIMOS Submodule Modifications](../troubleshooting/dimos_submodule_modifications.md)
+→ [WebRTC Configuration](Webrtc-Configuration)  
+→ [DIMOS Submodule Modifications](Dimos-Submodule-Modifications)
 
 ---
 
@@ -289,7 +281,7 @@ src/dimos-unitree/
 **Issue**: Mode conflict between Sport Mode and Nav2  
 **Status**: Temporarily abandoned for MVP  
 **Workaround**: Use Nav2 skills instead  
-**Details**: [MVP Plan Pivot](../history/mvp_plan_pivot.md)
+**Details**: [MVP Plan Pivot](Mvp-Plan-Pivot)
 
 ---
 
@@ -297,7 +289,7 @@ src/dimos-unitree/
 
 ### How to Contribute
 
-1. **Never edit in submodule** - See [DIMOS Development Policy](../development/dimos_development_policy.md)
+1. **Never edit in submodule** - See [DIMOS Development Policy](Dimos-Development-Policy)
 2. **Clone DIMOS separately**: `git clone git@github.com:danmartinez78/dimos-unitree.git`
 3. **Create feature branch**: `git checkout -b fix/my-improvement`
 4. **Make changes and test**
@@ -340,10 +332,10 @@ src/dimos-unitree/
 
 **New to DIMOS? Follow this path:**
 
-1. **Read**: [DIMOS README](../../src/dimos-unitree/README.md) (30 min)
-2. **Review**: [DIMOS Capabilities](dimos_capabilities.md) - See what's possible (15 min)
+1. **Read**: [DIMOS README](Readme) (30 min)
+2. **Review**: [DIMOS Capabilities](Dimos-Capabilities) - See what's possible (15 min)
 3. **Study**: Example code in `tests/run.py` (20 min)
-4. **Explore**: [DIMOS Agent Architecture](../software/agent/dimos_agent_architecture.md) (20 min)
+4. **Explore**: [DIMOS Agent Architecture](Dimos-Agent-Architecture) (20 min)
 5. **Practice**: Set up Docker environment and run example (1 hour)
 6. **Experiment**: Modify example to use different skills (1 hour)
 
@@ -367,9 +359,9 @@ src/dimos-unitree/
 
 - **[DIMOS Main Repo](https://github.com/dimensionalOS/dimos-unitree)** - Upstream source
 - **[Our Fork](https://github.com/danmartinez78/dimos-unitree)** - Our modifications
-- **[Documentation Issue Draft](dimos_documentation_issue_draft.md)** - Proposed improvements
-- **[Development Hub](../development/development_hub.md)** - ShadowHound dev processes
-- **[Architecture Hub](../architecture/architecture_hub.md)** - System architecture
+- **[Documentation Issue Draft](Dimos-Documentation-Issue-Draft)** - Proposed improvements
+- **[Development Hub](Development-Hub)** - ShadowHound dev processes
+- **[Architecture Hub](Architecture-Hub)** - System architecture
 
 ---
 

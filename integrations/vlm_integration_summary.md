@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # VLM Integration - Implementation Summary
 
 ## Purpose
@@ -296,10 +288,10 @@ Test vision missions:
 
 ## Resources & References
 
-- [Package README](../software/packages/shadowhound_skills/README.md)
-- [DIMOS Vision Discovery](dimos_vision_capabilities.md)
-- [Vision Integration Design](vision_integration_design.md)
-- [Camera Architecture](../architecture/camera_architecture.md)
+- [Package README](Readme)
+- [DIMOS Vision Discovery](Dimos-Vision-Capabilities)
+- [Vision Integration Design](Vision-Integration-Design)
+- [Camera Architecture](Camera-Architecture)
 
 ## Summary
 
@@ -316,4 +308,4 @@ The foundation is solid. Vision capabilities are ready for integration with the 
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../integrations/integrations_hub.md)
+- [Knowledge Base Index](Integrations-Hub)

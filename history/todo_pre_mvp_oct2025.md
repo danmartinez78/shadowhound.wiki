@@ -1,19 +1,10 @@
----
-tags: [project_overview/planning, backlog, tasks]
-status: active
-related: []
-summary: >
-  Prioritized backlog tracking outstanding ShadowHound work items, milestones, and recently completed tasks.
-aliases: [backlog, tasks]
----
-
 # Project TODO Backlog
 
 ## Purpose
 Track high, medium, and low priority tasks for the ShadowHound program while capturing recently completed work for historical context.
 
 ## Prerequisites
-- Awareness of the current mission goals outlined in [Project Roadmap](../project_overview/roadmap.md).
+- Awareness of the current mission goals outlined in [Project Roadmap](Roadmap).
 - Agreement with stakeholders on priority definitions (🔴 high, 🟡 medium, 🟢 low).
 - Access to supporting documentation referenced in each task bullet.
 
@@ -68,13 +59,13 @@ Track high, medium, and low priority tasks for the ShadowHound program while cap
 - [ ] Links to supporting docs verified and updated when files move.
 
 ## See Also
-- [Project Overview Hub](../project_overview/project_overview_hub.md) - Planning and status tracking
-- [Project Roadmap](../project_overview/roadmap.md) - High-level milestones
-- [Development Hub](../development/development_hub.md) - Contributor workflows
-- [LLM Integration](../software/llm/llm_hub.md) - Backend development tasks
-- [Troubleshooting](../troubleshooting/troubleshooting_hub.md) - Known issues and diagnostics
+- [Project Overview Hub](Project-Overview-Hub) - Planning and status tracking
+- [Project Roadmap](Roadmap) - High-level milestones
+- [Development Hub](Development-Hub) - Contributor workflows
+- [LLM Integration](Llm-Hub) - Backend development tasks
+- [Troubleshooting](Troubleshooting-Hub) - Known issues and diagnostics
 
 ## References
-- [Documentation Root](../project_overview/project_overview_hub.md)
-- [Software Hub](../software/software_hub.md)
-- [System Architecture](../architecture/architecture_hub.md)
+- [Documentation Root](Project-Overview-Hub)
+- [Software Hub](Software-Hub)
+- [System Architecture](Architecture-Hub)

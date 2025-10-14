@@ -1,11 +1,3 @@
----
-tags: [development/process, docs, planning]
-status: active
-related: []
-summary: >
-  Master plan for documentation cleanup and GitHub Wiki creation - organize structure, improve discoverability.
----
-
 # Documentation Cleanup & Wiki Plan
 
 **Date**: October 12, 2025  
@@ -139,33 +131,33 @@ indentation_fix.md
 # ShadowHound Documentation
 
 ## 🚀 Quick Start
-- [Quick Start Guide](project_overview/quick_start.md)
-- [Quick Reference](project_overview/quick_reference.md)
-- [Setup Status](project_overview/setup_status.md)
+- [Quick Start Guide](Quick-Start)
+- [Quick Reference](Quick-Reference)
+- [Setup Status](Setup-Status)
 
 ## 📖 Core Documentation
-- [Project Overview](project.md)
-- [Architecture](architecture/overview.md)
-- [Hardware Setup](hardware/README.md)
-- [Software Setup](software/README.md)
+- [Project Overview](Project)
+- [Architecture](Overview)
+- [Hardware Setup](Readme)
+- [Software Setup](Readme)
 
 ## 🛠️ Development
-- [Development Guide](development/guide.md)
-- [DIMOS Integration](software/dimos_quick_start.md)
-- [ROS2 Setup](software/ros2_setup.md)
+- [Development Guide](Guide)
+- [DIMOS Integration](Dimos-Quick-Start)
+- [ROS2 Setup](Ros2-Setup)
 
 ## 🔧 Configuration
-- [Environment Variables](software/configuration/environment_variables.md)
-- [LLM Backends](software/llm/backend_guide.md)
-- [Network Setup](networking/README.md)
+- [Environment Variables](Environment-Variables)
+- [LLM Backends](Backend-Guide)
+- [Network Setup](Readme)
 
 ## 🐛 Troubleshooting
-- [Troubleshooting Guide](troubleshooting/README.md)
-- [Known Issues](troubleshooting/known_issues.md)
+- [Troubleshooting Guide](Readme)
+- [Known Issues](Known-Issues)
 
 ## 📊 Project Management
-- [TODO](project_overview/todo.md)
-- [Roadmap](project_overview/roadmap.md)
+- [TODO](Todo)
+- [Roadmap](Roadmap)
 ```
 
 ### Phase 5: GitHub Wiki Setup 📖

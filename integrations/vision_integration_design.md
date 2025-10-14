@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Vision Integration Design
 
 ## Purpose
@@ -656,4 +648,4 @@ Once vision skills are stable and we have real-world usage data, we can evaluate
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../integrations/integrations_hub.md)
+- [Knowledge Base Index](Integrations-Hub)

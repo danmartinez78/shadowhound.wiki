@@ -1,11 +1,3 @@
----
-tags: [tools, documentation, obsidian]
-status: active
-related: [guide.md, setup.md, persistence.md]
-summary: >
-  Overview of Obsidian integration for visualizing ShadowHound documentation with graph view.
----
-
 # Obsidian Integration
 
 ## Purpose
@@ -36,7 +28,7 @@ This creates `docs_obs/` (gitignored) with:
 
 ### 1. Source Documentation (docs/)
 All documentation is authored in **standard Markdown** in the `docs/` directory:
-- Uses standard markdown links: `[text](../path/to/file.md)`
+- Uses standard markdown links: `[text](File)`
 - Works directly on GitHub.com, GitHub Pages, and Wiki
 - Committed to the repository
 
@@ -62,9 +54,9 @@ Running `./scripts/generate_obsidian_vault.sh`:
 
 ## Documentation
 
-- **[guide.md](guide.md)** - Complete guide to using the graph view
-- **[setup.md](setup.md)** - Manual UI configuration (if script doesn't work)
-- **[persistence.md](persistence.md)** - How graph settings persist
+- **[guide.md](Guide)** - Complete guide to using the graph view
+- **[setup.md](Setup)** - Manual UI configuration (if script doesn't work)
+- **[persistence.md](Persistence)** - How graph settings persist
 
 ## Key Features
 
@@ -83,7 +75,7 @@ Each directory is automatically color-coded:
 - **hardware** - Red (physical platform)
 - _...and 11 more directories_
 
-See [guide.md](guide.md) for complete color legend.
+See [guide.md](Guide) for complete color legend.
 
 ## Common Workflows
 
@@ -141,7 +133,7 @@ See [guide.md](guide.md) for complete color legend.
 ## References
 
 - [Obsidian Graph View Documentation](https://help.obsidian.md/Plugins/Graph+view)
-- [Documentation Root](../../index.md)
+- [Documentation Root](Index)
 - [Generate Vault Script](../../../scripts/generate_obsidian_vault.sh)
 
 ## Validation

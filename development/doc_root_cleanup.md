@@ -1,11 +1,3 @@
----
-tags: [development/cleanup, docs]
-status: complete
-related: []
-summary: >
-  COMPLETE: Inventory of unstructured files at docs/ root with proposed destinations (work executed October 2025).
----
-
 # Docs Root Cleanup Draft
 
 ## Purpose

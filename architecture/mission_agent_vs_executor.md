@@ -1,11 +1,3 @@
----
-tags: [architecture, ros2, design-patterns]
-status: active
-related: [mission_executor, mission_agent, separation_of_concerns, naming_refactor_plan]
-summary: >
-  Comprehensive guide to the two-layer architecture: MissionAgentNode (ROS2 wrapper) and MissionExecutor (cognitive layer).
----
-
 # Mission Agent vs Mission Executor: Complete Reference
 
 **Created**: 2025-10-13  
@@ -16,7 +8,7 @@ summary: >
 - `MissionAgentNode` → `MissionNode`
 - `MissionExecutor` → `RobotAgent`
 
-See [naming_refactor_plan.md](../development/naming_refactor_plan.md) for details.
+See [naming_refactor_plan.md](Naming-Refactor-Plan) for details.
 
 ---
 
@@ -463,7 +455,7 @@ These components will be renamed to better reflect their roles:
   - **Benefit**: Avoids "agent" confusion (only RobotAgent is the agent)
   - **Files**: `mission_agent.py` → `mission_node.py`
 
-**See**: [naming_refactor_plan.md](../development/naming_refactor_plan.md) for full details
+**See**: [naming_refactor_plan.md](Naming-Refactor-Plan) for full details
 
 **Timeline**: Phase 1 kickoff, batched with MockRobot implementation
 
@@ -497,8 +489,8 @@ Does it involve ROS topics, services, or parameters?
   - `mission_agent.py` - ROS2 wrapper node
   - `mission_executor.py` - Pure Python cognitive layer
 - **Related Docs**:
-  - [agent_robot_decoupling_analysis.md](../development/agent_robot_decoupling_analysis.md) - MockRobot strategy
-  - [naming_refactor_plan.md](../development/naming_refactor_plan.md) - Phase 1 rename plan
+  - [agent_robot_decoupling_analysis.md](Agent-Robot-Decoupling-Analysis) - MockRobot strategy
+  - [naming_refactor_plan.md](Naming-Refactor-Plan) - Phase 1 rename plan
 - **Design Patterns**:
   - [Humble Object](https://martinfowler.com/bliki/HumbleObject.html)
   - [Hexagonal Architecture](https://alistair.cockburn.us/hexagonal-architecture/)
@@ -935,6 +927,6 @@ This pattern enables:
 **Related Docs**:
 - [MissionExecutor Implementation](../../src/shadowhound_mission_agent/shadowhound_mission_agent/mission_executor.py)
 - [MissionAgentNode Implementation](../../src/shadowhound_mission_agent/shadowhound_mission_agent/mission_agent.py)
-- [Agent-Robot Decoupling Analysis](agent_robot_decoupling_analysis.md)
+- [Agent-Robot Decoupling Analysis](Agent-Robot-Decoupling-Analysis)
 
 **Updated**: 2025-10-13

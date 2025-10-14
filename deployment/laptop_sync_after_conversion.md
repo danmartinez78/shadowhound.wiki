@@ -1,11 +1,3 @@
----
-tags: [deployment, git, submodules]
-status: active
-related: []
-summary: >
-  Step-by-step guide for syncing laptop host after vcs→git submodule conversion.
----
-
 # Laptop Host Sync After Submodule Conversion
 
 ## Context

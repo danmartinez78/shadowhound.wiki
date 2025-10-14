@@ -1,11 +1,3 @@
----
-tags: [development, architecture, testing]
-status: active
-related: [robot_interface, mission_executor, testing_strategy]
-summary: >
-  Analysis of agent-robot coupling and strategies for decoupling to enable testing without hardware.
----
-
 # Agent-Robot Decoupling Analysis
 
 **Date**: 2025-10-13  
@@ -576,7 +568,7 @@ class MockUnitreeGo2(Robot):
 
 - [DIMOS Robot Base Class](../../src/dimos-unitree/dimos/robot/robot.py)
 - [MissionExecutor Implementation](../../src/shadowhound_mission_agent/shadowhound_mission_agent/mission_executor.py)
-- [Testing Strategy Doc](testing_strategy.md) (to be created)
+- [Testing Strategy Doc](Testing-Strategy) (to be created)
 
 ---
 

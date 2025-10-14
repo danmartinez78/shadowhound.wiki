@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Web UI Cleanup - October 6, 2025
 
 ## Purpose
@@ -133,4 +125,4 @@ ros2 launch shadowhound_mission_agent mission_agent.launch.py
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

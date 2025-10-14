@@ -1,11 +1,3 @@
----
-tags: [issue, workaround, llm, function-calling]
-status: testing
-related: []
-summary: >
-  System prompt engineering to force LLM function calling without modifying DIMOS
----
-
 # Forcing Function Calling with System Prompts
 
 ## Problem
@@ -259,9 +251,9 @@ If prompt engineering isn't effective enough, implement client wrapper (Option 1
 
 ## Related Issues
 
-- [vllm_tool_calling_configuration](vllm_tool_calling_configuration.md) - vLLM setup for tool calling
-- [vllm_mistral_tokenizer_hang](vllm_mistral_tokenizer_hang.md) - Mistral tokenizer fix
-- [DIMOS Agent Architecture](../software/agent/dimos_agent_architecture.md) - Why OpenAIAgent is required
+- [vllm_tool_calling_configuration](Vllm-Tool-Calling-Configuration) - vLLM setup for tool calling
+- [vllm_mistral_tokenizer_hang](Vllm-Mistral-Tokenizer-Hang) - Mistral tokenizer fix
+- [DIMOS Agent Architecture](Dimos-Agent-Architecture) - Why OpenAIAgent is required
 
 ## References
 

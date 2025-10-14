@@ -1,12 +1,3 @@
----
-tags: [development/tracking, tasks, project]
-status: active
-related: [roadmap.md, status_analysis_2025_10.md, cloud_agent_workflow.md]
-summary: >
-  Active TODO list for ShadowHound development - organized by phase with clear priorities,
-  acceptance criteria, and links to relevant documentation.
----
-
 # ShadowHound TODO List
 
 **Last Updated**: 2025-10-13 (Major revision based on status analysis)  
@@ -18,7 +9,7 @@ summary: >
 - Leverage cloud agents for suitable tasks
 - Clear acceptance criteria for all tasks
 
-See [Status Analysis (Oct 2025)](../project_overview/status_analysis_2025_10.md) for detailed assessment.
+See [Status Analysis (Oct 2025)](Status-Analysis-2025-10) for detailed assessment.
 
 ---
 
@@ -264,7 +255,7 @@ See [Roadmap Phase 2](../project_overview/roadmap.md#phase-2-mission-agent) for 
 - ✅ Helpful aliases (cb, source-ws, etc.)
 
 ### Pre-October 2025 (Historical Context)
-**Note**: These were marked as complete in previous versions but may not actually exist in codebase. See [Status Analysis](../project_overview/status_analysis_2025_10.md) for reality check.
+**Note**: These were marked as complete in previous versions but may not actually exist in codebase. See [Status Analysis](Status-Analysis-2025-10) for reality check.
 
 - ⚠️ Local LLM integration (claimed, needs verification)
 - ⚠️ Agent improvements for tool calling (claimed, needs verification)
@@ -305,7 +296,7 @@ When adding tasks, include:
 - ⚠️ **Maybe**: After examples established
 - ❌ **Not suitable**: Requires domain knowledge, architectural decisions
 
-**See**: [Cloud Agent Workflow](cloud_agent_workflow.md) for details
+**See**: [Cloud Agent Workflow](Cloud-Agent-Workflow) for details
 
 ---
 
@@ -331,11 +322,11 @@ When adding tasks, include:
 ---
 
 ## See Also
-- **[Roadmap](../project_overview/roadmap.md)** - Phase-by-phase plan with deliverables
-- **[Status Analysis](../project_overview/status_analysis_2025_10.md)** - Current state assessment
-- **[Cloud Agent Workflow](cloud_agent_workflow.md)** - High-velocity development
-- **[Development Hub](development_hub.md)** - All development processes
-- **[Quick Start](../project_overview/quick_start.md)** - Get started guide
+- **[Roadmap](Roadmap)** - Phase-by-phase plan with deliverables
+- **[Status Analysis](Status-Analysis-2025-10)** - Current state assessment
+- **[Cloud Agent Workflow](Cloud-Agent-Workflow)** - High-velocity development
+- **[Development Hub](Development-Hub)** - All development processes
+- **[Quick Start](Quick-Start)** - Get started guide
 
 ---
 

@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # ShadowHound Deployment Topology
 
 ## Purpose
@@ -154,4 +146,4 @@ When user reports an issue:
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../architecture/architecture_hub.md)
+- [Knowledge Base Index](Architecture-Hub)

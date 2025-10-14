@@ -1,12 +1,3 @@
----
-tags: [project_overview, status, analysis]
-status: active
-related: [roadmap.md, todo.md, setup_status.md]
-summary: >
-  Comprehensive analysis of ShadowHound project status as of October 2025, documenting
-  completed work, lessons learned, and revised priorities for next development phases.
----
-
 # Project Status Analysis - October 2025
 
 **Date**: 2025-10-13  

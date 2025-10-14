@@ -1,13 +1,3 @@
----
-tags: [development, planning]
-status: active
-related:
-  - devlog.md
-  - ../project_overview/mvp_embodied_ai_platform.md
-summary: >
-  Next steps for Oct 15 evening session - documentation cleanup continuation.
----
-
 # Next Session: Oct 15, 2025 Evening
 
 ## Session Goal

@@ -1,12 +1,3 @@
----
-tags: [simulation, index]
-status: active
-related: []
-aliases: [Simulation Index]
-summary: >
-  Simulation documentation index covering Isaac Sim, Gazebo, and digital twins.
----
-
 # Simulation Index
 
 ## Purpose
@@ -27,13 +18,13 @@ Aggregate simulation workflows that support rapid iteration before deploying to 
 - [ ] Simulation artifacts render correctly after link conversion
 
 ## See Also
-- [Isaac Sim Remote](../software/isaac_sim_remote.md) — Remote streaming setup
-- [Software Documentation](../software/software_hub.md) — ROS 2 packages and setup
-- [Documentation Index](../simulation/simulation_hub.md) — Complete documentation map
+- [Isaac Sim Remote](Isaac-Sim-Remote) — Remote streaming setup
+- [Software Documentation](Software-Hub) — ROS 2 packages and setup
+- [Documentation Index](Simulation-Hub) — Complete documentation map
 
 ## References
-- [Software Index](../software/software_hub.md)
+- [Software Index](Software-Hub)
 - NVIDIA Isaac Sim: https://docs.omniverse.nvidia.com/isaacsim/
 - Gazebo Documentation: https://gazebosim.org/
-- [Vault Index](../index.md)
+- [Vault Index](Index)
 - Vendor documentation for each simulator

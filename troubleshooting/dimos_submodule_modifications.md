@@ -1,11 +1,3 @@
----
-tags: [troubleshooting, git, submodules, devcontainer]
-status: active
-related: [development/submodule_policy]
-summary: >
-  Troubleshooting guide for persistent dimos-unitree submodule modifications - why they happen and how to prevent them.
----
-
 # DIMOS-Unitree Submodule Modification Issues
 
 ## Problem Summary
@@ -265,9 +257,9 @@ git diff --submodule  # Should not show submodule changes
 
 ## References
 
-- [Git Submodule Policy](../development/submodule_policy.md)
-- [DIMOS Development Policy](../development/dimos_development_policy.md)
-- [Copilot Instructions (Dev Env Setup)](../copilot-instructions.md)
+- [Git Submodule Policy](Submodule-Policy)
+- [DIMOS Development Policy](Dimos-Development-Policy)
+- [Copilot Instructions (Dev Env Setup)](Copilot-instructions)
 - Git Submodules: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 
 ## Change Log

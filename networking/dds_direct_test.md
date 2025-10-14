@@ -1,11 +1,3 @@
----
-tags: [networking/testing, dds, ros2, guide]
-status: draft
-related: []
-summary: >
-  Validate CycloneDDS (Ethernet) transport and basic ROS 2 communication without WebRTC.
----
-
 # ROS 2 DDS Direct Test
 
 ## Purpose
@@ -64,10 +56,10 @@ ros2 topic echo /go2_states --once
 - [ ] No WebRTC-only topics required
 
 ## See Also
-- [WebRTC Direct Test](../networking/webrtc_direct_test.md) - WiFi alternative with camera streaming
-- [Network Topologies](../hardware/network_power_topologies.md) - Router and LAN setup for DDS
-- [Startup Validation](../troubleshooting/startup_validation.md) - Common launch issues
+- [WebRTC Direct Test](Webrtc-Direct-Test) - WiFi alternative with camera streaming
+- [Network Topologies](Network-Power-Topologies) - Router and LAN setup for DDS
+- [Startup Validation](Startup-Validation) - Common launch issues
 
 ## References
-- [Networking Overview](../networking/networking_hub.md)
-- [Script Catalog](../software/scripts.md)
+- [Networking Overview](Networking-Hub)
+- [Script Catalog](Scripts)

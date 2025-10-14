@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Recent Changes Assessment (October 6, 2025)
 
 ## Purpose
@@ -255,9 +247,9 @@ ws.onmessage = (event) => {
 ### 3. Documentation & Process ⭐⭐⭐⭐⭐
 
 **New Files:**
-- [Development Log](../research/devlog.md) - Development journal
-- [Project TODO Backlog](../project_overview/todo.md) - Task tracking
-- [Script Catalog](../software/scripts.md) - Script documentation
+- [Development Log](Devlog) - Development journal
+- [Project TODO Backlog](Todo) - Task tracking
+- [Script Catalog](Scripts) - Script documentation
 - `docs/agent_refactor_analysis.md` - Architecture analysis
 - `docs/development_tracking.md` - Progress tracking
 - `docs/vision_integration_design.md` - Vision design (630 lines!)
@@ -864,9 +856,9 @@ If you want to dive deeper:
    - `docs/web_ui_mock_image_testing.md` - Mock image testing
 
 4. **Process:**
-   - [Development Log](../research/devlog.md) - Development journal
-   - [Project TODO Backlog](../project_overview/todo.md) - Task tracking
-   - [Script Catalog](../software/scripts.md) - Helper scripts
+   - [Development Log](Devlog) - Development journal
+   - [Project TODO Backlog](Todo) - Task tracking
+   - [Script Catalog](Scripts) - Helper scripts
 
 ---
 
@@ -879,4 +871,4 @@ If you want to dive deeper:
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

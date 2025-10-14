@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for shadowhound_mission_agent_api.
----
-
 # shadowhound_mission_agent API Reference
 
 Auto-generated Python API documentation.
@@ -353,5 +345,5 @@ Stop web server.
 
 ## References
 
-- [Package Overview](shadowhound_mission_agent.md)
-- [Return to Autodoc Index](_index.md)
+- [Package Overview](Shadowhound-Mission-Agent)
+- [Return to Autodoc Index](Index)

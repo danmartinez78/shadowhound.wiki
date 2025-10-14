@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for unitree_go.
----
-
 # unitree_go Package
 
 ## Package Metadata
@@ -29,7 +21,7 @@ Compatibility package for dimos-unitree integration
 
 ## Prerequisites
 
-- ROS 2 workspace configured per [ROS 2 Workstation Setup](../ros2_setup.md).
+- ROS 2 workspace configured per [ROS 2 Workstation Setup](Ros2-Setup).
 
 ## Steps
 
@@ -46,4 +38,4 @@ Compatibility package for dimos-unitree integration
 ## References
 
 - Source directory: `src/dimos-unitree/dimos/robot/unitree/external/go2_ros2_sdk/unitree_go`
-- [Return to Autodoc Index](_index.md)
+- [Return to Autodoc Index](Index)

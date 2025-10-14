@@ -1,11 +1,3 @@
----
-tags: [development, devlog, history]
-status: active
-related: [recent_work.md, experiments/README.md, project_history_oct_2025.md]
-summary: >
-  Daily development timeline - lightweight entries with links to detailed experiment docs
----
-
 # ShadowHound Development Log
 
 **Purpose**: Lightweight timeline of daily development activities  
@@ -1059,7 +1051,7 @@ docs/
 ### [Time]: [Activity Name]
 **Type**: Feature | Fix | Documentation | Refactor
 **Status**: ✅ Complete
-**Experiment Doc**: [experiments/name.md](experiments/name.md) (if applicable)
+**Experiment Doc**: [experiments/name.md](Name) (if applicable)
 
 Brief description of what was done and key results.
 
@@ -1075,7 +1067,7 @@ Brief description of what was done and key results.
 ### [Time]: [Experiment Name]
 **Type**: Feature | Research | Integration
 **Status**: ✅ Complete
-**Experiment Doc**: [experiments/{feature}_{topic}_{date}.md](experiments/{feature}_{topic}_{date}.md)
+**Experiment Doc**: [experiments/{feature}_{topic}_{date}.md]({feature}-{topic}-{date})
 
 One-sentence summary of the experiment and outcome.
 
@@ -1128,11 +1120,11 @@ Use template: `docs/development/experiments/template_experiment.md`
 6. Commit devlog update: `docs(devlog): [title]`
 
 ### See Also
-- **Experiment Guide**: [experiments/README.md](experiments/README.md)
-- **Experiment Template**: [experiments/template_experiment.md](experiments/template_experiment.md)
+- **Experiment Guide**: [experiments/README.md](Readme)
+- **Experiment Template**: [experiments/template_experiment.md](Template-Experiment)
 - **Example Experiments**:
-  - [local_llm_exploration_oct10_2025.md](experiments/local_llm_exploration_oct10_2025.md)
-  - [dimos_integration_oct05_2025.md](experiments/dimos_integration_oct05_2025.md)
+  - [local_llm_exploration_oct10_2025.md](Local-Llm-Exploration-Oct10-2025)
+  - [dimos_integration_oct05_2025.md](Dimos-Integration-Oct05-2025)
 
 ---
 

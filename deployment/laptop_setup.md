@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # ShadowHound Setup Guide for Ubuntu Laptop
 
 ## Purpose
@@ -333,4 +325,4 @@ Issues? Check:
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../deployment/deployment_hub.md)
+- [Knowledge Base Index](Deployment-Hub)

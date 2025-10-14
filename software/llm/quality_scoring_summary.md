@@ -94,8 +94,8 @@ llama3.1:70b
 
 ## Learn More
 
-- **Full Guide**: [ollama_quality_scoring.md](ollama_quality_scoring.md) - Complete methodology
-- **Benchmarking**: [ollama_benchmarking.md](ollama_benchmarking.md) - How to run tests
+- **Full Guide**: [ollama_quality_scoring.md](Ollama-Quality-Scoring) - Complete methodology
+- **Benchmarking**: [ollama_benchmarking.md](Ollama-Benchmarking) - How to run tests
 - **Academic Background**: 
   - [IFEval Paper](https://arxiv.org/abs/2311.07911) - Instruction-following evaluation
   - [OpenAI Evals](https://github.com/openai/evals) - Evaluation framework

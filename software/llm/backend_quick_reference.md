@@ -199,8 +199,8 @@ ros2 launch shadowhound_mission_agent mission_agent.launch.py \
 
 ## More Information
 
-- **Full Setup Guide**: [docs/ollama_setup.md](ollama_setup.md)
-- **Architecture Details**: [docs/ollama_backend_integration.md](ollama_backend_integration.md)
+- **Full Setup Guide**: [docs/ollama_setup.md](Ollama-Setup)
+- **Architecture Details**: [docs/ollama_backend_integration.md](Ollama-Backend-Integration)
 - **Ollama Documentation**: https://github.com/ollama/ollama
 
 ---

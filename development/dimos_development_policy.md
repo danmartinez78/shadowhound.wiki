@@ -1,11 +1,3 @@
----
-tags: [development/policy, dimos, git, workflow]
-status: active
-related: []
-summary: >
-  Principled workflow for DIMOS development to prevent branch divergence.
----
-
 # DIMOS Development Policy
 
 **Effective Date:** October 12, 2025  
@@ -513,14 +505,14 @@ git rebase origin/dev
 ## Related Documentation
 
 ## See Also
-- [Git Submodule Policy](../development/submodule_policy.md) — Why we use standard git submodules
-- [DIMOS Branch Consolidation](../development/dimos_branch_consolidation.md) — Fixing current divergence
-- [DIMOS Quick Start](../integrations/quickstart_dimos.md) — Getting started with DIMOS
-- [Development Index](../development/development_hub.md) — Complete development documentation
+- [Git Submodule Policy](Submodule-Policy) — Why we use standard git submodules
+- [DIMOS Branch Consolidation](Dimos-Branch-Consolidation) — Fixing current divergence
+- [DIMOS Quick Start](Quickstart-Dimos) — Getting started with DIMOS
+- [Development Index](Development-Hub) — Complete development documentation
 
 ## References
-- **Submodule Policy:** [Git Submodule Policy](../development/submodule_policy.md) - Why we don't edit submodules
-- **Consolidation Plan:** [DIMOS Branch Consolidation](../development/dimos_branch_consolidation.md) - How we're fixing current divergence
+- **Submodule Policy:** [Git Submodule Policy](Submodule-Policy) - Why we don't edit submodules
+- **Consolidation Plan:** [DIMOS Branch Consolidation](Dimos-Branch-Consolidation) - How we're fixing current divergence
 
 ---
 

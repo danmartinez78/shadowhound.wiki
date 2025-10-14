@@ -1,12 +1,3 @@
----
-tags: [issues, index]
-status: active
-related: []
-aliases: [Issues Index]
-summary: >
-  Known issues, workarounds, and tracked bugs for ShadowHound system.
----
-
 # Issues Index
 
 ## Purpose
@@ -19,15 +10,15 @@ Track known issues, workarounds, and bug investigation notes for the ShadowHound
 ## Active Issues
 
 ### vLLM & LLM Backends
-- **[vLLM Mistral Tokenizer Hang](../issues/vllm_mistral_tokenizer_hang.md)** — Inference hang issue with Mistral models
-- **[Forcing Function Calling](../issues/forcing_function_calling_with_prompts.md)** — Workaround for function calling reliability
-- **[vLLM Tool Calling Configuration](../issues/vllm_tool_calling_configuration.md)** — Configuration requirements
-- **[vLLM Tool Calling Not Executing](../issues/vllm_tool_calling_not_executing.md)** — Debugging tool execution
+- **[vLLM Mistral Tokenizer Hang](Vllm-Mistral-Tokenizer-Hang)** — Inference hang issue with Mistral models
+- **[Forcing Function Calling](Forcing-Function-Calling-With-Prompts)** — Workaround for function calling reliability
+- **[vLLM Tool Calling Configuration](Vllm-Tool-Calling-Configuration)** — Configuration requirements
+- **[vLLM Tool Calling Not Executing](Vllm-Tool-Calling-Not-Executing)** — Debugging tool execution
 
 ### System Issues
-- **[Start Script Issues](../issues/start_script_issues.md)** — Start script troubleshooting
-- **[Thor System Utilities](../issues/thor_system_utilities.md)** — Thor-specific system utilities
-- **[Mock Mode ROS Topic Dependency](../issues/mock_mode_ros_topic_dependency.md)** — ROS topic dependencies in mock mode
+- **[Start Script Issues](Start-Script-Issues)** — Start script troubleshooting
+- **[Thor System Utilities](Thor-System-Utilities)** — Thor-specific system utilities
+- **[Mock Mode ROS Topic Dependency](Mock-Mode-Ros-Topic-Dependency)** — ROS topic dependencies in mock mode
 
 ### Legacy Issues
 - known_issues.md (legacy, needs review)
@@ -47,7 +38,7 @@ Track known issues, workarounds, and bug investigation notes for the ShadowHound
 1. Document investigation steps
 2. Update issue document with root cause
 3. Link to fix/workaround in relevant docs
-4. Consider moving to [history/](../history/.md) if resolved
+4. Consider moving to [history/](History) if resolved
 
 ## Validation
 - [ ] Active issues have reproduction steps
@@ -55,11 +46,11 @@ Track known issues, workarounds, and bug investigation notes for the ShadowHound
 - [ ] Resolved issues moved to history or marked complete
 
 ## See Also
-- [Troubleshooting Documentation](../troubleshooting/troubleshooting_hub.md) — Diagnostic procedures
-- [LLM Backend Validation](../software/llm/llm_backend_validation.md) — Backend health checks
-- [Development Documentation](../development/development_hub.md) — Contribution guidelines
-- [Documentation Index](../issues/issues_hub.md) — Complete documentation map
+- [Troubleshooting Documentation](Troubleshooting-Hub) — Diagnostic procedures
+- [LLM Backend Validation](Llm-Backend-Validation) — Backend health checks
+- [Development Documentation](Development-Hub) — Contribution guidelines
+- [Documentation Index](Issues-Hub) — Complete documentation map
 
 ## References
-- [Documentation Root](../index.md)
+- [Documentation Root](Index)
 - GitHub Issues: https://github.com/danmartinez78/shadowhound/issues

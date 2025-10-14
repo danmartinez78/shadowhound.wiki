@@ -1,12 +1,3 @@
----
-tags: [project_overview/operations, onboarding, launch]
-status: active
-related: []
-summary: >
-  Rapid launch checklist for bringing up ShadowHound via the automated `start.sh` workflow.
-aliases: [launch, getting-started]
----
-
 # Quick Start Launch Checklist
 
 ## Purpose
@@ -14,8 +5,8 @@ Provide a condensed set of commands and expectations for operators who need to b
 
 ## Prerequisites
 - Repository cloned and opened inside the development container environment.
-- Environment configured according to [Environment Configuration Guide](../software/environment_configuration.md).
-- Familiarity with the helper scripts documented in [Script Catalog](../software/scripts.md).
+- Environment configured according to [Environment Configuration Guide](Environment-Configuration).
+- Familiarity with the helper scripts documented in [Script Catalog](Scripts).
 
 ## Steps
 1. Run the dependency check to confirm the workstation is ready.
@@ -49,14 +40,14 @@ Provide a condensed set of commands and expectations for operators who need to b
 - [x] Scripts verified to exist and match documented usage patterns.
 
 ## See Also
-- [Project Overview Hub](../project_overview/project_overview_hub.md) - Planning and operations
-- [Quick Reference](../project_overview/quick_reference.md) - Command cheat sheet
-- [Startup Validation](../troubleshooting/startup_validation.md) - Health checks
-- [Robot Testing](../troubleshooting/quick_start_robot_test.md) - Hardware validation
-- [Environment Variables](../software/configuration/environment_variables.md) - Configuration reference
+- [Project Overview Hub](Project-Overview-Hub) - Planning and operations
+- [Quick Reference](Quick-Reference) - Command cheat sheet
+- [Startup Validation](Startup-Validation) - Health checks
+- [Robot Testing](Quick-Start-Robot-Test) - Hardware validation
+- [Environment Variables](Environment-Variables) - Configuration reference
 
 ## References
-- [Documentation Root](../project_overview/project_overview_hub.md)
-- [Software Hub](../software/software_hub.md)
-- [Development Hub](../development/development_hub.md)
+- [Documentation Root](Project-Overview-Hub)
+- [Software Hub](Software-Hub)
+- [Development Hub](Development-Hub)
 ```

@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Merge: VLM Integration into DIMOS Integration
 
 ## Purpose
@@ -299,4 +291,4 @@ VLM integration Phase 1 is now fully merged into `feature/dimos-integration`. Th
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../history/history_hub.md)
+- [Knowledge Base Index](History-Hub)

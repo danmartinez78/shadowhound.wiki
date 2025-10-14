@@ -1,11 +1,3 @@
----
-tags: [hardware/sensors, configuration, vision]
-status: draft
-related: []
-summary: >
-  Configuration guide for omnidirectional vision layer including parabolic and 360° cameras.
----
-
 # Omni Vision + Context Layer (360° / Parabolic Camera)
 
 ## Purpose
@@ -119,12 +111,12 @@ Below is a curated list of **parabolic and 360° cameras** suitable for indoor r
 - [ ] ROI gating strategy planned for VLM integration
 
 ## See Also
-- [360° Vision Options](../hardware/omni_vision_exploration.md) — Comprehensive sensor comparison and research
-- [Network & Power Topologies](../hardware/network_power_topologies.md) — Wiring configurations for sensors
-- [Hardware Index](../hardware/hardware_hub.md) — Complete hardware documentation
+- [360° Vision Options](Omni-Vision-Exploration) — Comprehensive sensor comparison and research
+- [Network & Power Topologies](Network-Power-Topologies) — Wiring configurations for sensors
+- [Hardware Index](Hardware-Hub) — Complete hardware documentation
 
 ## References
-- [Hardware Stack Overview](../hardware/hardware_hub.md)
-- [Documentation Index](../index.md)
+- [Hardware Stack Overview](Hardware-Hub)
+- [Documentation Index](Index)
 - DreamVu PAL family documentation
 - RealSense D555 specifications

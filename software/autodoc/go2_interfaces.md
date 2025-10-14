@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for go2_interfaces.
----
-
 # go2_interfaces Package
 
 ## Package Metadata
@@ -29,7 +21,7 @@ ROS2 message interfaces for Go2 robot communication (merged unitree_go and go2_i
 
 ## Prerequisites
 
-- ROS 2 workspace configured per [ROS 2 Workstation Setup](../ros2_setup.md).
+- ROS 2 workspace configured per [ROS 2 Workstation Setup](Ros2-Setup).
 
 ## Steps
 
@@ -46,4 +38,4 @@ ROS2 message interfaces for Go2 robot communication (merged unitree_go and go2_i
 ## References
 
 - Source directory: `src/dimos-unitree/dimos/robot/unitree/external/go2_ros2_sdk/go2_interfaces`
-- [Return to Autodoc Index](_index.md)
+- [Return to Autodoc Index](Index)

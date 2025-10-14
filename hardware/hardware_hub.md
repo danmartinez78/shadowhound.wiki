@@ -1,12 +1,3 @@
----
-tags: [hardware, index]
-status: draft
-related: []
-aliases: [Hardware Index]
-summary: >
-  Hardware documentation index covering sensors, compute, power distribution, and mechanical assemblies.
----
-
 # Hardware Index
 
 ## Purpose
@@ -33,12 +24,12 @@ Provide a curated map of hardware documentation for the ShadowHound platform.
 - [ ] Links render correctly after conversion to public outputs.
 
 ## See Also
-- [Network & Power Topologies](../hardware/network_power_topologies.md) — Comprehensive wiring configurations
-- [360° Vision Options](../hardware/omni_vision_exploration.md) — Sensor research and comparison
-- [Networking Documentation](../networking/networking_hub.md) — DDS and WebRTC connectivity
-- [Troubleshooting Index](../troubleshooting/troubleshooting_hub.md) — Hardware diagnostic procedures
+- [Network & Power Topologies](Network-Power-Topologies) — Comprehensive wiring configurations
+- [360° Vision Options](Omni-Vision-Exploration) — Sensor research and comparison
+- [Networking Documentation](Networking-Hub) — DDS and WebRTC connectivity
+- [Troubleshooting Index](Troubleshooting-Hub) — Hardware diagnostic procedures
 
 ## References
-- [Vault Index](../index.md)
+- [Vault Index](Index)
 - Hardware CAD (link when available)
 - Supplier datasheets stored in `_assets/`

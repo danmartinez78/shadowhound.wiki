@@ -1,11 +1,3 @@
----
-tags: [development/process, git, merge]
-status: complete
-related: []
-summary: >
-  COMPLETE: Merge checklist for feature/local-llm-support → dev branch (October 2025).
----
-
 # Merge Checklist: feature/local-llm-support → dev
 
 **Date**: October 12, 2025  

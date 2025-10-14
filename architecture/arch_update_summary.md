@@ -1,11 +1,3 @@
----
-tags: [project, legacy]
-status: draft
-related: []
-summary: >
-  Legacy documentation preserved from earlier phases for review and migration.
----
-
 # Architecture Update Summary
 
 ## Purpose
@@ -186,4 +178,4 @@ _This architectural shift positions ShadowHound to deliver mission-critical capa
 - [ ] Outstanding migration work captured as tasks in the backlog.
 
 ## References
-- [Knowledge Base Index](../architecture/architecture_hub.md)
+- [Knowledge Base Index](Architecture-Hub)

@@ -1,11 +1,3 @@
----
-tags: [software, autodoc]
-status: draft
-related: []
-summary: >
-  Auto-generated reference for lidar_processor_cpp.
----
-
 # lidar_processor_cpp Package
 
 ## Package Metadata
@@ -29,7 +21,7 @@ C++ ROS2 package for processing LiDAR data from Go2 robot
 
 ## Prerequisites
 
-- ROS 2 workspace configured per [ROS 2 Workstation Setup](../ros2_setup.md).
+- ROS 2 workspace configured per [ROS 2 Workstation Setup](Ros2-Setup).
 
 ## Steps
 
@@ -46,4 +38,4 @@ C++ ROS2 package for processing LiDAR data from Go2 robot
 ## References
 
 - Source directory: `src/dimos-unitree/dimos/robot/unitree/external/go2_ros2_sdk/lidar_processor_cpp`
-- [Return to Autodoc Index](_index.md)
+- [Return to Autodoc Index](Index)
