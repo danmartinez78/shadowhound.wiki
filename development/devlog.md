@@ -21,62 +21,6 @@ summary: >
 
 ## 2025-10-14 (Tuesday)
 
-### Late Evening: README Correction & Status Analysis Archive (07:00-07:15)
-**Type**: Documentation Fix
-**Status**: ✅ Complete
-**Impact**: README now accurately reflects actual accomplishments from project history
-
-**Problem Discovered**:
-- Previous README based on incorrect `status_analysis_2025_10.md`
-- Status analysis claimed "no implementation" when ~2,100 LOC exists
-- Analysis contradicted comprehensive project_history_oct_2025.md
-
-**Corrections Made**:
-- ✅ Archived incorrect status analysis to legacy
-- ✅ Rewrote README based on project_history (authoritative source)
-- ✅ Fact-checked MVP roadmap (accurate - no changes needed)
-
-**README Now Correctly States**:
-- Mission agent implemented (~2,100 LOC)
-- Custom FastAPI web UI (479 LOC built from scratch)
-- Dual LLM backends validated on hardware (OpenAI + vLLM)
-- 389 commits in 10 days (Oct 3-13)
-- SLAM + Nav2 tested on physical Go2
-- Known constraints documented (WebRTC API, MockRobot, Thor GPU)
-
-**Commits**: `e4969fb` (README correction + archive status analysis)
-
----
-
-### Late Evening: Dev Branch Preparation for Main Merge (06:45-07:00)
-**Type**: Infrastructure + Documentation
-**Status**: ⚠️ Superseded by correction above
-**Impact**: Main branch protected, but README needed correction
-
-**Activities**:
-- Enabled branch protection on main branch (requires PR, status checks, no force push)
-- Updated root README (but based on incorrect status analysis)
-- Simplified and modernized content structure
-- Added MVP roadmap focus and goals
-- Updated documentation links (Wiki + Pages now working)
-
-**Branch Protection Settings** (still valid):
-- ✅ Requires pull request for merge
-- ✅ Requires "check-links" status check to pass
-- ✅ No force pushes allowed
-- ✅ No deletions allowed
-- ✅ Admins not enforced (allows emergency fixes)
-
-**Next Steps**:
-- Wait for Issue #29 PR (wiki conversion improvements)
-- Review and merge Issue #29 when ready
-- Merge dev → main (after Issue #29)
-- Development directory cleanup (tomorrow)
-
-**Commits**: `091e2aa` (initial README), `e8c9509` (devlog)
-
----
-
 ### Evening: PR #28 Review & Merge - Wiki Sync for Dev Branch (06:30-06:45)
 **Type**: PR Review
 **PR**: #28
