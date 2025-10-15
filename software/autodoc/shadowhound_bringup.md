@@ -43,5 +43,4 @@ Launch files and configurations for ShadowHound autonomous robot system
 ## References
 
 - Source directory: `src/shadowhound_bringup`
-- [API Reference](Shadowhound-Bringup-Api) (if Python package)
 - [Return to Autodoc Index](Index)
