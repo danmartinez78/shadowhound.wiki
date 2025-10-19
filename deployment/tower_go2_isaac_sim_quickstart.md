@@ -303,6 +303,34 @@ echo $ROS_DOMAIN_ID  # Should match across machines
 export ROS_LOCALHOST_ONLY=0
 ```
 
+### RTX Rendering Warning
+
+**Warning**: `HydraEngine rtx failed creating scene renderer`  
+**Error**: `The currently installed NVIDIA graphics driver is unsupported`
+
+These warnings occur when the NVIDIA driver is below the minimum recommended version (535.129). The simulation **will still run** but RTX features may be limited.
+
+**Current status**:
+- Tower driver: 535.18.02 (or 535.274.02)
+- Minimum required: 535.129.03
+- Status: ⚠️ Functional but outdated
+
+**To update driver (optional)**:
+```bash
+# Check current version
+nvidia-smi | grep "Driver Version"
+
+# Update to latest (requires reboot)
+sudo apt update
+sudo apt install nvidia-driver-550  # Latest stable as of Oct 2025
+sudo reboot
+```
+
+**If simulation doesn't start**:
+1. Check GPU detected: `nvidia-smi` (should show RTX 4070 Ti)
+2. Verify Isaac Sim installed: `python -c "import isaacsim"`
+3. Check for X11 display issues (if using remote connection)
+
 ---
 
 ## Performance Tips
