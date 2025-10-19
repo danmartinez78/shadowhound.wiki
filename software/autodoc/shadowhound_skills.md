@@ -38,4 +38,5 @@ Vision and perception skills for ShadowHound autonomous robot
 ## References
 
 - Source directory: `src/shadowhound_skills`
+- [API Reference](Shadowhound-Skills-Api) (if Python package)
 - [Return to Autodoc Index](Index)
