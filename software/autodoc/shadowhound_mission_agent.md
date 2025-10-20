@@ -38,5 +38,4 @@ ShadowHound mission agent for autonomous robot control using DIMOS framework
 ## References
 
 - Source directory: `src/shadowhound_mission_agent`
-- [API Reference](Shadowhound-Mission-Agent-Api) (if Python package)
 - [Return to Autodoc Index](Index)
