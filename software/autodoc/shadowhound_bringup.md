@@ -11,7 +11,6 @@
 
 ### Launch Files
 - `src/shadowhound_bringup/launch/shadowhound.launch.py`
-- `src/shadowhound_bringup/launch/sim_autonomy.launch.py`
 
 ### Parameter Files
 - `src/shadowhound_bringup/config/default.yaml`
@@ -44,5 +43,4 @@ Launch files and configurations for ShadowHound autonomous robot system
 ## References
 
 - Source directory: `src/shadowhound_bringup`
-- [API Reference](Shadowhound-Bringup-Api) (if Python package)
 - [Return to Autodoc Index](Index)
