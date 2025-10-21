@@ -11,7 +11,6 @@
 
 ### Launch Files
 - `src/shadowhound_bringup/launch/shadowhound.launch.py`
-- `src/shadowhound_bringup/launch/sim_autonomy.launch.py`
 
 ### Parameter Files
 - `src/shadowhound_bringup/config/default.yaml`
